@@ -69,7 +69,7 @@ const whatWeDo: (IconItem & { image: string })[] = [
     index: "02",
     title: "Business Automation",
     description:
-      "Workflow automation solutions that reduce repetitive work across payroll, approvals, documents, reporting, operations, and customer processes.",
+      "Business process automation solutions that reduce repetitive work across payroll, approvals, documents, reporting, operations, and customer processes.",
     icon: Workflow,
     image: "/images/about/wwd2.jpg",
   },
@@ -286,7 +286,7 @@ const faqs = [
   {
     question: "What does Oglas AI do?",
     answer:
-      "Oglas AI develops custom software solutions, ERP and payroll systems, workflow automation, employee self-service portals, computer vision solutions, AI document processing systems, AI assistants, dashboards, and integrated business systems.",
+      "Oglas AI is among the business process automation companies helping organizations improve operations through custom software, ERP and payroll systems, workflow automation, employee self-service portals, computer vision, AI document processing, dashboards, and integrated business systems.",
   },
   {
     question: "Where is Oglas AI based in the UAE?",
@@ -411,10 +411,7 @@ export default function AboutPage() {
             </h1>
             <ArrowRule className="mt-8 text-white/70" />
             <p className="mt-8 max-w-xl text-lg leading-8 text-white/90">
-              Oglas AI is a Dubai-based custom software and practical AI company
-              helping businesses replace disconnected tools, repetitive
-              processes, and manual work with software designed around the way
-              they operate.
+              Oglas AI is a Dubai-based custom software and practical AI company helping businesses streamline operations through business process automation, connected systems, and software designed around the way they work.
             </p>
             <p className="mt-5 max-w-xl text-base leading-8 text-white/80">
               From ERP and payroll systems to <a className="content-link" href="/workflow-automation-in-dubai-uae">workflow automation</a>, computer
@@ -463,10 +460,7 @@ export default function AboutPage() {
                 works first, then design and build the technology around it.
               </p>
               <p className="text-base leading-8 text-steel">
-                Our work sits at the intersection of custom software development,
-                business automation, and practical AI — helping UAE and global
-                organizations improve everyday operations without adding
-                unnecessary technological complexity.
+                Our work sits at the intersection of custom software development, business process automation, and practical AI — helping UAE and global organizations improve everyday operations without adding unnecessary technological complexity.
               </p>
             </div>
             <div className="glass-light mt-9 flex items-start gap-4 rounded-[1.5rem] px-6 py-6">
@@ -644,12 +638,7 @@ export default function AboutPage() {
               <SplitTitle>{"UAE-Based. Built for Global Business"}</SplitTitle>
             </h2>
             <p className="mt-7 max-w-xl text-base leading-8 text-steel">
-              Oglas AI is a{" "}
-              <strong className="font-semibold text-onyx">
-                Dubai-based custom software and AI solutions company
-              </strong>
-              , serving businesses that need custom software, automation, and
-              practical AI solutions.
+              Oglas AI is one of the software development companies in UAE helping businesses implement custom software, business automation, and practical AI solutions tailored to their operational needs.
             </p>
             <p className="mt-5 max-w-xl text-base leading-8 text-steel">
               Our UAE base gives us a strong understanding of the region&apos;s

@@ -250,7 +250,7 @@ export function ErpPayrollPage() {
         <div className="mx-auto grid w-full max-w-[1160px] items-center gap-12 px-4 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rise">
             <h1 className="text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.1rem]">
-              <SplitTitle at={1}>{"ERP & Payroll Automation"}</SplitTitle>
+              <SplitTitle at={1}>{"ERP Software Development Services in Dubai, UAE"}</SplitTitle>
             </h1>
             <ArrowRule className="mt-8 text-white/70" />
             <p className="lead-serif mt-8 max-w-2xl text-2xl leading-9 text-white md:text-[1.7rem] md:leading-10">
@@ -258,12 +258,7 @@ export function ErpPayrollPage() {
               operates.
             </p>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/85 md:text-lg">
-              Oglas AI designs and develops customized ERP and payroll solutions for
-              businesses in Dubai and across the UAE. We connect <a className="content-link" href="/employee-self-service-in-dubai-uae">employee records</a>,
-              attendance, leave, approvals, payroll, and reporting into a more
-              organized workflow, adapting the system to your business rules and
-              operational requirements instead of forcing your teams into a rigid
-              software structure.
+              Oglas AI is an ERP software development company in Dubai, developing customized ERP and payroll solutions for businesses across the UAE. We connect employee records, attendance, leave, approvals, payroll, and reporting into a more organized workflow, adapting the system to your business rules and operational requirements instead of forcing your teams into a rigid software structure.
             </p>
             <Link href="/contact" className="btn btn-light mt-9">
               Book a Free Consultation
@@ -362,7 +357,7 @@ export function ErpPayrollPage() {
         />
         <div className="mx-auto grid w-full max-w-[1160px] gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr]">
           <h2 className="text-4xl leading-[1.05] text-white md:text-[3.2rem]">
-            <SplitTitle>{"Built Around Your Payroll Rules and Operating Structure"}</SplitTitle>
+            <SplitTitle>{"ERP Software Development Dubai Businesses Can Rely On"}</SplitTitle>
           </h2>
           <div className="space-y-5 text-base leading-8 text-white/90 md:text-lg">
             <p>
@@ -394,13 +389,12 @@ export function ErpPayrollPage() {
       <section className="bg-white py-20 md:py-28">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <h2 className="max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Connect ERP, Payroll, HR and Finance"}</SplitTitle>
+            <SplitTitle>{"Custom ERP Software Built Around Your Payroll Rules and Operating Structure"}</SplitTitle>
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>ERP and payroll should not operate as isolated systems.</p>
             <p>
-              Oglas AI can connect relevant business processes and existing systems
-              so information can move more efficiently between:
+              Oglas AI develops custom ERP software and payroll automation solutions around these requirements, helping businesses create workflows that match their operations rather than forcing teams to adapt to a fixed software structure.
             </p>
           </div>
 

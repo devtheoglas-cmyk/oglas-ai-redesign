@@ -5,9 +5,9 @@ export type SeoEntry = {
 
 export const staticPageSeo: Record<string, SeoEntry> = {
   "/": {
-    title: "Custom Software Development & AI Solutions in Dubai | Oglas AI",
+    title: "Software Development Companies in UAE | Oglas AI",
     description:
-      "Oglas AI builds custom software and practical AI in Dubai, UAE: ERP, workflow automation, dashboards and portals. Book a free consultation.",
+      "Oglas AI is among the software development companies in UAE, delivering custom software, business process automation, ERP and AI solutions for businesses.",
   },
   "/services": {
     title: "Custom Software & AI Solutions in Dubai | Oglas AI Services",
@@ -35,9 +35,9 @@ export const staticPageSeo: Record<string, SeoEntry> = {
       "Practical guides from Oglas AI on custom software, AI adoption, ERP, workflow automation and computer vision for UAE businesses. Read the latest.",
   },
   "/about": {
-    title: "About Oglas AI | Custom Software & Practical AI Company",
+    title: "About Oglas AI | Business Process Automation & AI",
     description:
-      "Oglas AI is a UAE-based custom software and practical AI company building ERP, automation, computer vision and AI systems around your business.",
+      "Meet Oglas AI, a Dubai-based technology partner delivering business process automation, custom software and practical AI for businesses across the UAE.",
   },
   "/build": {
     title: "Build Your Custom Software | Oglas AI Build Lab",
@@ -57,14 +57,14 @@ export const staticPageSeo: Record<string, SeoEntry> = {
 
 export const serviceSeo: Record<string, SeoEntry> = {
   "custom-software-development-services-in-dubai-uae": {
-    title: "Custom Software Development Company in Dubai & UAE | Oglas AI",
+    title: "Custom Software Development in Dubai | Oglas AI",
     description:
-      "Oglas AI is a custom software development company in Dubai, building business applications, ERP and CRM systems, portals and integrations for businesses across the UAE.",
+      "Oglas AI delivers custom software development in Dubai, including ERP, CRM, business applications, portals, integrations and AI solutions for UAE businesses.",
   },
   "erp-software-company-in-dubai-uae": {
-    title: "ERP Software Company UAE | Custom ERP Dubai | Oglas AI",
+    title: "ERP Software Development Company in Dubai | Oglas AI",
     description:
-      "Oglas AI builds customized ERP Software Company in Dubai and the UAE, connecting HR, attendance, payroll, approvals, reporting and business systems.",
+      "Oglas AI is an ERP software development company in Dubai, building customized ERP and payroll solutions that connect HR, attendance, finance and reporting.",
   },
   "computer-vision-solutions-in-dubai-uae": {
     title: "Computer Vision Solutions in Dubai & UAE | Oglas AI",

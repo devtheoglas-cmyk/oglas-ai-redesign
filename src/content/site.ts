@@ -549,7 +549,7 @@ export const helpSlides: HelpSlide[] = [
     eyebrow: "01 · Simplify",
     title: "Simplify Everyday Work",
     description:
-      "We build business software and workflow automation solutions that reduce repetitive work across payroll, approvals, HR, and daily operations.",
+      "We build business software and business process automation solutions that reduce repetitive work across payroll, approvals, HR, and daily operations.",
     closer: "Streamlined operations. Happier teams. Better results.",
     points: [
       {
@@ -700,6 +700,6 @@ export const homepageFaqs: FaqItem[] = [
     question:
       "How do I choose the right custom software development company in Dubai?",
     answer:
-      "When choosing a software development partner, look for a company that understands your business, has experience across industries, builds tailored solutions rather than one-size-fits-all products, provides long-term support, and focuses on measurable business outcomes. At Oglas AI, we begin every project by understanding your business before recommending the right technology solution.",
+      "When comparing software development and business process automation companies, look for a partner that understands your business workflows, has experience across industries, develops tailored solutions, provides long-term support, and focuses on measurable business outcomes. At Oglas AI, we understand your business requirements before recommending the right software, automation, or AI solution.",
   },
 ];

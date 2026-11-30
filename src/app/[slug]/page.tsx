@@ -1313,7 +1313,7 @@ function CustomSoftwarePage() {
             Custom Software Development
           </p>
           <h1 className="mt-7 max-w-3xl text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.1rem]">
-              <SplitTitle>{"Custom Software Development for Businesses in Dubai & UAE"}</SplitTitle>
+              <SplitTitle>{"Custom Software Development Services in Dubai, UAE"}</SplitTitle>
             </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
             Your business has its own workflows, rules, teams, systems, and
@@ -1321,11 +1321,7 @@ function CustomSoftwarePage() {
             them — not force them into a rigid process.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-7 text-white/85">
-            As a custom software development company in Dubai, Oglas AI develops
-            tailored business applications, ERP and CRM systems, portals, and
-            integrations for businesses across the UAE and beyond. Each solution
-            is designed around your workflows, business rules, and operational
-            requirements.
+            Oglas AI provides custom software development in Dubai, building tailored business applications, ERP and CRM systems, portals, and integrations for businesses across the UAE and beyond. Each solution is designed around your workflows, business rules, and operational requirements.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
@@ -1438,11 +1434,10 @@ function CustomSoftwarePage() {
             What We Build
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Custom Software Designed for Real Business Operations"}</SplitTitle>
+            <SplitTitle>{"Custom Software Development Dubai Businesses Can Rely On"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
-            From individual business applications to connected enterprise systems,
-            we develop software around specific operational requirements.
+            From individual business applications to connected enterprise systems, we deliver tailored software solutions for Dubai businesses based on their specific operational requirements.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">

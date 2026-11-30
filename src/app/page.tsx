@@ -50,14 +50,11 @@ export default async function Home() {
         <div className="relative mx-auto flex min-h-[max(40rem,100svh)] w-full max-w-[1160px] flex-col justify-end px-4 pb-14 pt-36 md:pb-20">
           <div className="max-w-4xl">
             <h1 className="title-caps text-[2.55rem] text-white sm:text-6xl lg:text-[4.6rem]">
-              <SplitTitle at={6}>Custom Software &amp; AI Built Around Real Business Operations</SplitTitle>
+              <SplitTitle at={6}>Software Development &amp; Business Process Automation for UAE Businesses</SplitTitle>
             </h1>
             <ArrowRule className="mt-9 text-white/70" />
             <p className="mt-8 max-w-xl text-base leading-8 text-white/85 md:text-[17px]">
-              Oglas AI provides <a className="content-link" href="/custom-software-development-services-in-dubai-uae">custom software development</a> and practical AI solutions
-              for businesses in Dubai, the UAE, and global markets. We build <a className="content-link" href="/erp-software-company-in-dubai-uae">ERP systems</a>,
-              workflow automation, business applications, dashboards, portals, and
-              AI-powered solutions around how your business actually operates.
+              Oglas AI is among the software development companies in UAE, providing custom software development and practical AI solutions for businesses in Dubai and across global markets. We build ERP systems, business process automation solutions, applications, dashboards, portals, and AI-powered systems around how your business actually operates.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <Link href="/contact" className="btn btn-light">
@@ -136,7 +133,7 @@ export default async function Home() {
           <SectionHeading
             eyebrow="How We Help"
             title="How We Help Your Business"
-            summary="Every business has unique challenges and goals. We create custom software and AI solutions that simplify operations, empower your teams, and help you grow with confidence."
+            summary="Every business has unique challenges and goals. We deliver custom software and business process automation solutions that simplify operations, empower your teams, and help your business grow with confidence."
           />
           <div className="mt-20 grid gap-x-6 gap-y-14 md:grid-cols-2">
             {helpSlides.map((slide) => (
