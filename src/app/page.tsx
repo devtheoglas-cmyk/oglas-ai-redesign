@@ -49,7 +49,7 @@ export default async function Home() {
 
         <div className="relative mx-auto flex min-h-[max(40rem,100svh)] w-full max-w-[1160px] flex-col justify-end px-4 pb-14 pt-36 md:pb-20">
           <div className="max-w-4xl">
-            <h1 className="title-caps text-[2.55rem] text-white sm:text-6xl lg:text-[4.6rem]">
+            <h1 className="text-[2.55rem] text-white sm:text-6xl lg:text-[4.6rem]">
               <SplitTitle at={6}>Software Development &amp; Business Process Automation for UAE Businesses</SplitTitle>
             </h1>
             <ArrowRule className="mt-9 text-white/70" />
