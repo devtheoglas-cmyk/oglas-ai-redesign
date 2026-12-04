@@ -2877,7 +2877,7 @@ function WorkflowAutomationPage() {
             Streamline everyday office operations with custom office automation solutions from Oglas AI. We help businesses automate document management, employee requests, internal approvals, task assignments, invoice processing and routine administrative workflows. Reduce manual work, improve productivity and keep your office operations running smoothly.
           </p>
 
-          <p className="pill">
+          <p className="pill mt-10">
             How Oglas AI Builds It
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
