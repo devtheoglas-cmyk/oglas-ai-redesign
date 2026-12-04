@@ -221,7 +221,7 @@ export function ChatbotsKnowledgePage() {
       <PageHero
         eyebrow="AI ASSISTANCE"
         title="AI Chatbot Development & Knowledge Assistants in Dubai & UAE"
-        summary="Oglas AI provides AI chatbot development services in Dubai and across the UAE, creating custom AI chatbots and knowledge assistants tailored to your business requirements. Our AI chatbot solutions help employees and customers access company information, manage enquiries and receive relevant answers using approved business knowledge, defined policies and escalation workflows."
+        summary="Oglas AI is a chatbot development company in Dubai and across the UAE, building custom AI chatbots and knowledge assistants tailored to your business requirements. Our chatbot development services help employees and customers access company information, manage enquiries and receive relevant answers using approved business knowledge, defined policies and escalation workflows."
       >
         <TalkToOglas className="btn btn-light mt-8" defaultProjectType="AI Chatbots & Knowledge Assistants">
           Book a Free Consultation <ArrowRight className="h-4 w-4" />

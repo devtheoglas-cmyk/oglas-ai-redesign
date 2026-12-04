@@ -511,7 +511,7 @@ export function IndustrialIotPage() {
         <div className="mx-auto grid w-full max-w-[1160px] items-center gap-12 px-4 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rise">
             <h1 className="text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.1rem]">
-              <SplitTitle at={2}>{"Industrial IoT & Safety Monitoring"}</SplitTitle>
+              <SplitTitle at={2}>{"Industrial IoT Solutions & Safety Monitoring in Dubai & UAE"}</SplitTitle>
             </h1>
             <ArrowRule className="mt-8 text-white/70" />
             <p className="lead-serif mt-8 max-w-2xl text-2xl leading-9 text-white md:text-[1.7rem] md:leading-10">

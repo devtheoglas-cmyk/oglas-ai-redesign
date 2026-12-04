@@ -34,7 +34,7 @@ const capabilities: { icon: LucideIcon; title: string; copy: string }[] = [
   {
     icon: Calculator,
     title: "Payroll Automation",
-    copy: "Automate payroll workflows around salary structures, allowances, deductions, attendance, overtime, and business-specific payroll rules. The system can be designed around the way your payroll team works rather than relying on a fixed process.",
+    copy: "For businesses looking for digital payroll services in Dubai and across the UAE, Oglas AI develops customized payroll software and automation workflows. We build payroll processes around salary structures, allowances, deductions, attendance, overtime and business-specific payroll rules, helping teams manage payroll operations through a system designed for their requirements.",
   },
   {
     icon: UsersRound,

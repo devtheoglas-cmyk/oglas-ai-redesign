@@ -45,7 +45,7 @@ const capabilities: { icon: LucideIcon; title: string; copy: string }[] = [
   {
     icon: ListChecks,
     title: "Lead Qualification & Follow-Up",
-    copy: "Structure lead qualification and automated lead follow-up workflows around your business requirements, helping teams manage enquiries consistently throughout the sales process.",
+    copy: "Use sales automation solutions in Dubai and across the UAE to streamline lead qualification, enquiry assignment and sales follow-ups. We build automated workflows that help businesses assign leads, trigger follow-up tasks and notifications, and manage enquiries consistently throughout the sales pipeline.",
   },
   {
     icon: Mail,
@@ -256,7 +256,7 @@ export function MarketingAutomationPage() {
         <div className="mx-auto grid w-full max-w-[1160px] items-center gap-12 px-4 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rise">
             <h1 className="text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.1rem]">
-            <SplitTitle at={1}>{"Marketing Automation Services in Dubai & UAE"}</SplitTitle>
+            <SplitTitle at={1}>{"Marketing Automation Agency in Dubai & UAE"}</SplitTitle>
             </h1>
             <ArrowRule className="mt-8 text-white/70" />
             <p className="lead-serif mt-8 max-w-2xl text-2xl leading-9 text-white md:text-[1.7rem] md:leading-10">
@@ -494,10 +494,10 @@ export function MarketingAutomationPage() {
       <section className="bg-white py-20 md:py-28">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <h2 className="max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Marketing Automation in Practice: 24/7 Meta Ads Monitoring"}</SplitTitle>
+            <SplitTitle>{"AI Marketing Automation in Dubai & UAE: 24/7 Meta Ads Monitoring"}</SplitTitle>
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
-            <p>Managing advertising campaigns requires regular monitoring of budgets, ads and performance signals. Manual account checks can make continuous campaign monitoring difficult.</p>
+            <p>AI marketing automation helps businesses monitor advertising campaigns, review performance signals and support optimization decisions with less reliance on manual checks.</p>
             <p>Oglas AI developed a marketing agent that monitors Meta Ads performance around the clock, reviews campaign signals and supports optimization decisions based on live performance patterns.</p>
             <div>
               <h3 className="text-xl font-normal text-onyx">Key capabilities</h3>

@@ -107,7 +107,7 @@ const workflowCapabilities = [
   {
     title: "Approval Workflows",
     description:
-      "Route requests to the right people, apply your business rules, and trigger the next step as soon as an approval is completed.",
+      "Use approval workflow software built around your business rules to automate request routing, multi-level approvals, reminders, document handling and status updates. Oglas AI develops custom approval workflow automation solutions for businesses in Dubai and across the UAE, helping teams manage approval processes and keep requests moving efficiently.",
   },
   {
     title: "Document Routing",
@@ -1321,7 +1321,7 @@ function CustomSoftwarePage() {
             them — not force them into a rigid process.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-7 text-white/85">
-            Oglas AI provides custom software development in Dubai, building tailored business applications, ERP and CRM systems, portals, and integrations for businesses across the UAE and beyond. Each solution is designed around your workflows, business rules, and operational requirements.
+            As a custom software development company in Dubai, Oglas AI builds tailored business applications, ERP and CRM systems, portals, and integrations for businesses across the UAE. We design each solution around your existing workflows, business rules and operational requirements.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
@@ -1512,6 +1512,18 @@ function CustomSoftwarePage() {
           <p className="mt-10 text-center text-base font-semibold text-onyx">
             The objective isn&apos;t to add AI because it is available. It&apos;s
             to use AI where it improves a real business process.
+          </p>
+        </div>
+      </section>
+
+      {/* Custom AI Development */}
+      <section className="bg-white py-20 md:py-24">
+        <div className="mx-auto w-full max-w-[1160px] px-4">
+          <h2 className="max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
+            <SplitTitle>{"Custom AI Development Services in Dubai & UAE"}</SplitTitle>
+          </h2>
+          <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
+            Oglas AI develops custom AI-powered software solutions designed around specific business requirements. We help businesses integrate artificial intelligence into their existing applications and workflows through AI document processing, intelligent assistants, business data analysis, computer vision and automated decision-making. Our custom AI development approach focuses on building practical solutions that improve business operations and connect AI capabilities with real workflows.
           </p>
         </div>
       </section>
