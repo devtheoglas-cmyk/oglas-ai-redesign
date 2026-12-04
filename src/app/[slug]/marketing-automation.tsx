@@ -40,7 +40,7 @@ const capabilities: { icon: LucideIcon; title: string; copy: string }[] = [
   {
     icon: Database,
     title: "CRM Automation",
-    copy: "Use CRM workflow automation to manage repetitive activities such as lead updates, stage changes, task creation, notifications, and other routine workflow actions.",
+    copy: "Use CRM automation solutions in Dubai and across the UAE to manage lead updates, pipeline stages, task assignments, follow-up reminders and notifications. Build workflows around your existing CRM and sales process.",
   },
   {
     icon: ListChecks,
