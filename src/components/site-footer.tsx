@@ -4,6 +4,47 @@ import { BrandMark } from "@/components/brand-mark";
 import { OglasBrandmark } from "@/components/oglas-logo";
 import { company, navigation, services } from "@/content/site";
 
+const socialLinks = [
+  { label: "Instagram", href: "https://www.instagram.com/oglas_ai/", icon: "instagram" },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61593560519781", icon: "facebook" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/oglas-ai/", icon: "linkedin" },
+  { label: "Twitter", href: "https://x.com/oglas_ai", icon: "twitter" },
+] as const;
+
+function SocialIcon({ icon }: { icon: (typeof socialLinks)[number]["icon"] }) {
+  if (icon === "instagram") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 fill-none stroke-current stroke-[1.8]">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" className="fill-current stroke-none" />
+      </svg>
+    );
+  }
+
+  if (icon === "facebook") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 fill-current">
+        <path d="M13.5 21v-8h2.75l.5-3H13.5V8.15c0-.87.24-1.65 1.7-1.65H17V3.8c-.31-.04-1.38-.14-2.6-.14-2.57 0-4.33 1.57-4.33 4.45V10H7.2v3h2.87v8h3.43Z" />
+      </svg>
+    );
+  }
+
+  if (icon === "linkedin") {
+    return (
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 fill-current">
+        <path d="M5.1 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.3 9h3.6v11.5H3.3V9Zm5.8 0h3.45v1.57h.05c.48-.9 1.65-1.85 3.4-1.85 3.64 0 4.32 2.4 4.32 5.52v6.26h-3.6v-5.55c0-1.32-.03-3.02-1.84-3.02-1.85 0-2.13 1.44-2.13 2.92v5.65H9.1V9Z" />
+      </svg>
+    );
+  }
+
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 fill-current">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.657l-5.214-6.817-5.965 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z" />
+    </svg>
+  );
+}
+
 export function SiteFooter() {
   return (
     <footer className="bg-mesh-deep overflow-hidden text-white">
@@ -21,6 +62,20 @@ export function SiteFooter() {
             {company.email}
             <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
+          <div className="mt-8 flex items-center gap-3" aria-label="Oglas AI social profiles">
+            {socialLinks.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Oglas AI on ${social.label}`}
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white/80 transition hover:border-white hover:bg-white/15 hover:text-white"
+              >
+                <SocialIcon icon={social.icon} />
+              </a>
+            ))}
+          </div>
         </div>
 
         <div>
@@ -45,12 +100,6 @@ export function SiteFooter() {
             >
               Privacy Policy
             </Link>
-            <a
-              href="https://www.linkedin.com/company/oglas-ai/"
-              className="w-fit text-[15px] text-white/80 transition hover:text-white"
-            >
-              LinkedIn
-            </a>
           </div>
         </div>
 

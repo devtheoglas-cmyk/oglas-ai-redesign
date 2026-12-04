@@ -17,7 +17,12 @@ export function StructuredData() {
         name: company.name,
         url: baseUrl,
         logo: `${baseUrl}/icon.svg`,
-        sameAs: ["https://www.linkedin.com/company/oglas-ai/"],
+        sameAs: [
+          "https://www.instagram.com/oglas_ai/",
+          "https://www.facebook.com/profile.php?id=61593560519781",
+          "https://www.linkedin.com/company/oglas-ai/",
+          "https://x.com/oglas_ai",
+        ],
         email: company.email,
         description: company.positioning,
         address: {
