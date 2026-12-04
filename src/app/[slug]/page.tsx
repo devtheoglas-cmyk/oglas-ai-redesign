@@ -2775,6 +2775,17 @@ function WorkflowAutomationPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
+          <h2 className="max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
+            <SplitTitle>{"Office Automation Services in Dubai & UAE"}</SplitTitle>
+          </h2>
+          <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
+            Streamline everyday office operations with custom office automation solutions from Oglas AI. We help businesses automate document management, employee requests, internal approvals, task assignments, invoice processing and routine administrative workflows. Reduce manual work, improve productivity and keep your office operations running smoothly.
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white py-20 md:py-24">
+        <div className="mx-auto w-full max-w-[1160px] px-4">
           <p className="pill">
             What We Automate
           </p>
