@@ -201,6 +201,12 @@ export default function IndustriesPage() {
                     </span>
                   ))}
                 </div>
+                {industry.slug === "manpower-staffing" ? (
+                  <Link href="/industries/manpower-staffing" className="content-link mt-6 inline-flex items-center gap-2 font-semibold">
+                    Explore manpower &amp; staffing software
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>

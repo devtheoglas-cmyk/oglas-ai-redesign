@@ -24,6 +24,11 @@ export const staticPageSeo: Record<string, SeoEntry> = {
     description:
       "AI agents, trading intelligence and automation for Forex and CFD brokers, fintechs, liquidity providers and prop firms. Download the brochure.",
   },
+  "/industries/manpower-staffing": {
+    title: "Manpower & Staffing Software in UAE | Oglas AI",
+    description:
+      "Custom software for UAE manpower companies, including employee self-service, payroll automation, document tracking and HR approval workflows.",
+  },
   "/case-studies": {
     title: "Custom Software & AI Case Studies | Oglas AI",
     description:

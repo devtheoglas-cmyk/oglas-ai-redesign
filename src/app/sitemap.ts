@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "",
     "/industries",
     "/industries/forex-trading",
+    "/industries/manpower-staffing",
     "/case-studies",
     "/insights",
     "/about",
