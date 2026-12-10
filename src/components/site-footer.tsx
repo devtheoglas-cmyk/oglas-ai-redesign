@@ -100,6 +100,12 @@ export function SiteFooter() {
             >
               Privacy Policy
             </Link>
+            <Link
+              href="/au/"
+              className="w-fit text-[15px] text-white/80 transition hover:text-white"
+            >
+              Australia
+            </Link>
           </div>
         </div>
 

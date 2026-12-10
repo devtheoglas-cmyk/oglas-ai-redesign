@@ -30,7 +30,7 @@ export default function robots(): MetadataRoute.Robots {
         ...publicCrawlerAccess,
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: [`${baseUrl}/sitemap.xml`, `${baseUrl}/au/sitemap.xml`],
     host: "www.oglas-ai.com",
   };
 }
