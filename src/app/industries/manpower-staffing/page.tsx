@@ -6,7 +6,6 @@ import {
   Database,
   FileText,
   Gauge,
-  GitBranch,
   ShieldCheck,
   UsersRound,
   Workflow,
@@ -76,7 +75,7 @@ const processSteps = [
   ],
   [
     "Validate",
-    "We test relevant features, user permissions, approval processes, integrations and operational scenarios against the agreed requirements.",
+    "We test relevant features, user permissions, approval processes, integrations and operational scenarios to ensure the system works according to the agreed requirements.",
   ],
   [
     "Deploy & Improve",
@@ -87,35 +86,35 @@ const processSteps = [
 const faqs = [
   [
     "What Software Does a Manpower Company Need?",
-    "The software requirements depend on the company's workforce structure and operational processes. Common requirements include employee self-service portals, HR management, attendance integration, payroll automation, employee document management, approval workflows and workforce reporting. A custom solution can bring selected processes together based on the company's actual requirements.",
+    "The software requirements depend on the company's workforce structure and operational processes. Common requirements include employee self-service portals, HR management, attendance integration, payroll automation, employee document management, approval workflows and workforce reporting.\n\nA custom solution can bring selected processes together based on the company's actual requirements.",
   ],
   [
     "Can Manpower Companies Automate Employee Management?",
-    "Yes. Employee-related workflows such as HR requests, leave submissions, document-related activities, approvals and employee information access can be organised through customised software. The level of automation depends on the workflows and functionality included in the implementation.",
+    "Yes. Employee-related workflows such as HR requests, leave submissions, document-related activities, approvals and employee information access can be organised through customised software.\n\nThe level of automation depends on the workflows and functionality included in the implementation.",
   ],
   [
     "Can an Employee Self-Service Portal Manage Employee Documents?",
-    "An employee self-service portal can support employee document management, relevant document information, configured expiry alerts and employee-related workflows. The exact document functionality depends on the agreed project scope and business requirements.",
+    "An employee self-service portal can support employee document management, relevant document information, configured expiry alerts and employee-related workflows.\n\nThe exact document functionality depends on the agreed project scope and business requirements.",
   ],
   [
     "Can Payroll Software Integrate With Attendance Systems?",
-    "Payroll software can integrate with compatible attendance systems where suitable technical integration methods are available. This can help approved attendance information flow into payroll workflows and reduce repeated manual data entry. A technical assessment is required to confirm compatibility.",
+    "Payroll software can integrate with compatible attendance systems where suitable technical integration methods are available.\n\nThis can help approved attendance information flow into payroll workflows and reduce repeated manual data entry. A technical assessment is required to confirm compatibility.",
   ],
   [
     "Can Manpower Software Support Multiple Branches?",
-    "Yes. Custom software can be structured around different branches, departments, employee categories and user responsibilities. The required access permissions, reporting structure and workflows can be defined during the planning stage.",
+    "Yes. Custom software can be structured around different branches, departments, employee categories and user responsibilities.\n\nThe required access permissions, reporting structure and workflows can be defined during the planning stage.",
   ],
   [
     "Can Oglas AI Customise Software for Staffing Companies?",
-    "Yes. Oglas AI develops custom software solutions based on business requirements, including employee self-service portals, HR management workflows, payroll automation, document management and compatible system integrations. The solution is planned around your existing processes and the specific functionality your business needs.",
+    "Yes. Oglas AI develops custom software solutions based on business requirements, including employee self-service portals, HR management workflows, payroll automation, document management and compatible system integrations.\n\nThe solution is planned around your existing processes and the specific functionality your business needs.",
   ],
   [
     "Can We Integrate Our Existing ERP or Payroll Software?",
-    "Where the existing systems support suitable integration methods, Oglas AI can assess opportunities to connect them with relevant employee, HR and operational workflows. Compatibility, data access, available APIs and security requirements are evaluated before implementation.",
+    "Where the existing systems support suitable integration methods, Oglas AI can assess opportunities to connect them with relevant employee, HR and operational workflows.\n\nCompatibility, data access, available APIs and security requirements are evaluated before implementation.",
   ],
   [
     "How Long Does It Take to Develop Manpower Management Software?",
-    "Development time depends on the required features, software complexity, existing system integrations, data requirements and testing scope. Oglas AI first understands your business requirements and defines the proposed development scope before determining an appropriate implementation plan.",
+    "Development time depends on the required features, software complexity, existing system integrations, data requirements and testing scope.\n\nOglas AI first understands your business requirements and defines the proposed development scope before determining an appropriate implementation plan.",
   ],
 ] as const;
 
@@ -143,7 +142,11 @@ function SectionTitle({
       ) : null}
       {summary ? (
         <p className="mt-5 text-base leading-8 text-steel md:text-lg">
-          {summary}
+          {summary.split("\n\n").map((paragraph) => (
+            <span key={paragraph} className="mb-5 block last:mb-0">
+              {paragraph}
+            </span>
+          ))}
         </p>
       ) : null}
     </div>
@@ -165,7 +168,6 @@ export default function ManpowerStaffingPage() {
         faqs={faqs.map(([question, answer]) => ({ question, answer }))}
       />
       <PageHero
-        eyebrow="Manpower & Staffing"
         title="Custom Manpower & Staffing Software for UAE Businesses"
         summary="Managing a growing workforce involves more than maintaining employee records. Manpower and staffing companies need to coordinate employee information, HR requests, attendance, payroll, documents and internal approvals across different teams and locations."
       >
@@ -195,7 +197,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Real Results From Manpower Software Projects"
+            title="REAL RESULTS FROM MANPOWER SOFTWARE PROJECTS"
             subheading="Measurable Improvements in HR and Payroll Operations"
             summary="Good software should make a measurable difference to everyday operations. Oglas AI's manpower-company projects demonstrate how employee self-service and workflow automation can reduce repetitive administrative work and improve processing efficiency."
           />
@@ -223,8 +225,8 @@ export default function ManpowerStaffingPage() {
                 Under 10 Seconds
               </p>
               <p className="mt-3 text-base leading-7 text-steel">
-                Automated payroll processing step achieved through payroll
-                automation integrated with ESS.
+                Automated payroll processing step achieved through a payroll
+                automation solution integrated with ESS.
               </p>
             </article>
             <article className="rounded-2xl border border-brand/10 bg-pearl p-7">
@@ -233,8 +235,9 @@ export default function ManpowerStaffingPage() {
                 1–2 Business Days to Under 10 Seconds
               </p>
               <p className="mt-3 text-base leading-7 text-steel">
-                A reduction in the time required for the automated payroll
-                processing step compared with the previous manual process.
+                A significant reduction in the time required for the automated
+                payroll processing step compared with the previous manual
+                process.
               </p>
             </article>
           </div>
@@ -251,9 +254,11 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Challenges Faced by Manpower & Staffing Companies"
+            title="CHALLENGES FACED BY MANPOWER & STAFFING COMPANIES"
             subheading="Managing a Large Workforce Shouldn't Mean More Manual Administration"
-            summary="As manpower and staffing companies grow, managing employee information and everyday operations can become increasingly difficult. HR teams may need to handle hundreds of employee queries, monitor document-related activities, follow up on approvals and coordinate information between different systems. When these activities depend heavily on spreadsheets, emails and manual communication, even routine processes can consume valuable time."
+            summary={
+              "As manpower and staffing companies grow, managing employee information and everyday operations can become increasingly difficult.\n\nHR teams may need to handle hundreds of employee queries, monitor document-related activities, follow up on approvals and coordinate information between different systems.\n\nWhen these activities depend heavily on spreadsheets, emails and manual communication, even routine processes can consume valuable time."
+            }
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {challenges.map(([title, copy]) => (
@@ -280,9 +285,11 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Custom Software Solutions for Manpower & Staffing Operations"
+            title="CUSTOM SOFTWARE SOLUTIONS FOR MANPOWER & STAFFING OPERATIONS"
             subheading="Software That Connects Your Workforce Processes"
-            summary="Oglas AI develops customised software solutions that help manpower and staffing companies organise employee information, simplify HR administration and improve payroll and operational workflows. Rather than forcing your business to adapt to a fixed software structure, we design the required functionality around your workforce, responsibilities and existing processes."
+            summary={
+              "Oglas AI develops customised software solutions that help manpower and staffing companies organise employee information, simplify HR administration and improve payroll and operational workflows.\n\nRather than forcing your business to adapt to a fixed software structure, we design the required functionality around your workforce, responsibilities and existing processes."
+            }
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -294,6 +301,9 @@ export default function ManpowerStaffingPage() {
                 Give employees a centralised way to manage supported HR
                 activities while helping HR teams reduce repetitive
                 administrative work.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                An employee self-service portal can include:
               </p>
               <ul className="mt-6 grid gap-3 text-base leading-7 text-steel">
                 {[
@@ -312,15 +322,17 @@ export default function ManpowerStaffingPage() {
                 ))}
               </ul>
               <p className="mt-6 text-base leading-8 text-steel">
-                Employees can access relevant information and submit supported
-                requests through a structured portal. HR teams and managers can
-                monitor requests, review submissions and manage approvals
-                through defined workflows.
+                Employees can access the relevant information and submit
+                supported requests through a structured portal. HR teams and
+                managers can monitor requests, review submissions and manage
+                approvals through defined workflows.
               </p>
               <p className="mt-5">
+                Explore our{" "}
                 <ServiceLink href="/employee-self-service-in-dubai-uae">
                   ESS &amp; HR Portal Development Services
                 </ServiceLink>
+                .
               </p>
             </article>
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -331,6 +343,10 @@ export default function ManpowerStaffingPage() {
               <p className="mt-4 text-base leading-8 text-steel">
                 Simplify payroll-related operations by connecting employee
                 information, attendance, leave, approvals and payroll processes.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Depending on your requirements, customised payroll software can
+                support:
               </p>
               <ul className="mt-6 grid gap-3 text-base leading-7 text-steel">
                 {[
@@ -352,14 +368,19 @@ export default function ManpowerStaffingPage() {
               <p className="mt-6 text-base leading-8 text-steel">
                 By reducing repeated data entry and connecting relevant
                 information, businesses can create a more organised payroll
-                process. The system can also work alongside compatible existing
-                HR, attendance and ERP applications, subject to technical
-                assessment.
+                process.
+              </p>
+              <p className="mt-6 text-base leading-8 text-steel">
+                The system can also be designed to work alongside compatible
+                existing HR, attendance and ERP applications, subject to
+                technical assessment.
               </p>
               <p className="mt-5">
+                Explore our{" "}
                 <ServiceLink href="/erp-software-company-in-dubai-uae">
                   ERP &amp; Payroll Automation Services
                 </ServiceLink>
+                .
               </p>
             </article>
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -371,6 +392,9 @@ export default function ManpowerStaffingPage() {
                 Reduce repetitive follow-ups and improve the way
                 employee-related activities move between employees, managers and
                 HR teams.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Custom workflow automation can support:
               </p>
               <ul className="mt-6 grid gap-3 text-base leading-7 text-steel">
                 {[
@@ -389,14 +413,17 @@ export default function ManpowerStaffingPage() {
                 ))}
               </ul>
               <p className="mt-6 text-base leading-8 text-steel">
-                When an employee submits a request, the system can route it to
-                the appropriate manager, notify relevant users and update its
-                status as it moves through the configured approval process.
+                For example, when an employee submits a request, the system can
+                route it to the appropriate manager, notify the relevant users
+                and update its status as the request moves through the
+                configured approval process.
               </p>
               <p className="mt-5">
+                Explore our{" "}
                 <ServiceLink href="/workflow-automation-in-dubai-uae">
                   Workflow Automation Services
                 </ServiceLink>
+                .
               </p>
             </article>
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -406,7 +433,11 @@ export default function ManpowerStaffingPage() {
               </h3>
               <p className="mt-4 text-base leading-8 text-steel">
                 Give HR, finance and management teams better access to relevant
-                workforce information through structured reports and dashboards.
+                workforce information.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Depending on the agreed project scope, reporting and dashboard
+                functionality can include:
               </p>
               <ul className="mt-6 grid gap-3 text-base leading-7 text-steel">
                 {[
@@ -423,6 +454,11 @@ export default function ManpowerStaffingPage() {
                   </li>
                 ))}
               </ul>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Instead of collecting information manually from different
+                sources, authorised users can access relevant information
+                through structured reports and dashboards.
+              </p>
               <p className="mt-6 text-base leading-8 text-steel">
                 The reporting functionality is designed around the information
                 available in connected systems and the requirements established
@@ -437,7 +473,7 @@ export default function ManpowerStaffingPage() {
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <div className="max-w-4xl">
             <h2 className="text-4xl leading-[1.05] md:text-[3.2rem]">
-              How Connected Manpower Software Works
+              HOW CONNECTED MANPOWER SOFTWARE WORKS
             </h2>
             <h3 className="mt-6 text-2xl font-light leading-tight text-white md:text-[1.9rem]">
               Bring Your Workforce Processes Into One Connected Workflow
@@ -445,32 +481,38 @@ export default function ManpowerStaffingPage() {
             <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Managing employee information, attendance, HR requests and payroll
               through disconnected systems can create unnecessary administrative
-              work. A connected software environment helps relevant information
-              move between the appropriate processes, reducing repeated data
-              entry and improving coordination between teams.
+              work.
+            </p>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
+              A connected software environment helps relevant information move
+              between the appropriate processes, reducing repeated data entry
+              and improving coordination between teams.
             </p>
           </div>
+          <p className="mt-8 font-semibold text-white">
+            Illustrative Workforce Management Workflow
+          </p>
           <div className="mt-12 grid gap-4 md:grid-cols-5">
             {[
               [
                 "01",
                 "Employee Information & Requests",
-                "Employees and authorised users access relevant information, submit HR requests and manage supported document-related activities.",
+                "Employees and authorised users access relevant employee information, submit HR requests and manage supported document-related activities.",
               ],
               [
                 "02",
                 "HR & Attendance Systems",
-                "Employee records, approved requests, leave information and available attendance data are organised within relevant systems.",
+                "Employee records, approved requests, leave information and available attendance data are organised within the relevant systems.",
               ],
               [
                 "03",
                 "Approval & Workflow Automation",
-                "Configured business rules route requests and information to appropriate managers or HR personnel for review and approval.",
+                "Configured business rules route requests and information to the appropriate managers or HR personnel for review and approval.",
               ],
               [
                 "04",
                 "Payroll Processing",
-                "Approved employee and attendance inputs can flow into configured payroll workflows according to salary structures and business rules.",
+                "Approved employee and attendance inputs can flow into configured payroll workflows for processing according to the company's salary structures and business rules.",
               ],
               [
                 "05",
@@ -483,12 +525,15 @@ export default function ManpowerStaffingPage() {
                 className="rounded-2xl border border-white/10 bg-white/5 p-6"
               >
                 <span className="text-xs font-semibold tracking-[0.16em] text-cyan">
-                  {number}
+                  {number}.
                 </span>
                 <h3 className="mt-5 text-lg font-semibold text-white">
                   {title}
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-white/70">{copy}</p>
+                {number !== "05" ? (
+                  <span className="mt-4 block text-white/70">↓</span>
+                ) : null}
               </article>
             ))}
           </div>
@@ -503,9 +548,11 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Manpower Software Case Studies"
+            title="MANPOWER SOFTWARE CASE STUDIES"
             subheading="Real Solutions. Measurable Operational Improvements."
-            summary="Oglas AI has worked on manpower-company projects focused on reducing repetitive HR administration and improving payroll processing. These projects demonstrate how custom software can address specific operational problems rather than simply adding another application to the business."
+            summary={
+              "Oglas AI has worked on manpower-company projects focused on reducing repetitive HR administration and improving payroll processing.\n\nThese projects demonstrate how custom software can address specific operational problems rather than simply adding another application to the business."
+            }
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -520,27 +567,62 @@ export default function ManpowerStaffingPage() {
               <h4 className="mt-7 text-lg font-semibold text-onyx">
                 Challenge
               </h4>
-              <p className="mt-3 text-base leading-8 text-steel">
-                The HR team was spending considerable time answering repeated
-                employee questions, managing request follow-ups and guiding
-                staff through routine HR processes. Employees depended on HR
-                personnel for basic information and updates, creating a
-                continuous administrative workload.
+              <p className="mt-5 text-base leading-8 text-steel">
+                The HR team was spending a considerable amount of time answering
+                repeated employee questions, managing request follow-ups and
+                guiding staff through routine HR processes.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Employees depended on HR personnel for basic information and
+                updates, creating a continuous administrative workload.
               </p>
               <h4 className="mt-6 text-lg font-semibold text-onyx">Solution</h4>
-              <p className="mt-3 text-base leading-8 text-steel">
+              <p className="mt-5 text-base leading-8 text-steel">
                 Oglas AI developed an employee self-service portal that allowed
-                employees to raise HR queries, check request status, access
-                guided information and manage supported HR interactions through
-                a centralised portal.
+                employees to:
+              </p>
+              <ul className="mt-6 grid gap-3 text-base leading-7 text-steel">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                  <span>Raise HR queries.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                  <span>Check the status of their requests.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                  <span>Access guided information.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                  <span>
+                    Manage supported HR interactions through a centralised
+                    portal.
+                  </span>
+                </li>
+              </ul>
+              <p className="mt-5 text-base leading-8 text-steel">
+                This reduced employees&apos; direct dependency on HR personnel
+                for repeated questions and helped organise routine HR
+                communication.
               </p>
               <h4 className="mt-6 text-lg font-semibold text-onyx">Results</h4>
-              <p className="mt-3 text-2xl font-semibold text-onyx">
-                300 minutes of HR time saved per day
+              <p className="mt-5 text-base leading-8 text-steel">
+                <strong>300 minutes</strong> of HR time saved per day.
               </p>
-              <p className="mt-2 text-base leading-8 text-steel">
-                110 hours recovered across a 22-working-day month, equivalent to
-                nearly 14 working days of HR capacity recovered each month.
+              <p className="mt-5 text-base leading-8 text-steel">
+                <strong>110 hours</strong> recovered across a 22-working-day
+                month.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                Equivalent to nearly <strong>14 working days</strong> of HR
+                capacity recovered every month.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                The result demonstrates how a well-designed ESS portal can
+                reduce repetitive administrative work and allow HR teams to
+                focus on more valuable responsibilities.
               </p>
             </article>
             <article className="rounded-2xl border border-brand/10 bg-pearl p-8">
@@ -554,25 +636,48 @@ export default function ManpowerStaffingPage() {
               <h4 className="mt-7 text-lg font-semibold text-onyx">
                 Challenge
               </h4>
-              <p className="mt-3 text-base leading-8 text-steel">
-                Payroll processing required two to three staff members and
+              <p className="mt-5 text-base leading-8 text-steel">
+                Payroll processing was a major operational challenge for the
+                company.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                The existing process required two to three staff members and
                 approximately one to two business days to complete a payroll
                 cycle. Employee information, payroll inputs and approval-related
                 data required manual coordination.
               </p>
               <h4 className="mt-6 text-lg font-semibold text-onyx">Solution</h4>
-              <p className="mt-3 text-base leading-8 text-steel">
+              <p className="mt-5 text-base leading-8 text-steel">
                 Oglas AI automated the payroll workflow and integrated it with
-                the employee self-service layer, connecting relevant payroll
-                inputs, employee records and approval information.
+                the employee self-service layer.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                The system connected relevant payroll inputs, employee records
+                and approval information, reducing the need for manual
+                consolidation.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                This created a more structured payroll process in which relevant
+                information could move through the configured workflow.
               </p>
               <h4 className="mt-6 text-lg font-semibold text-onyx">Results</h4>
-              <p className="mt-3 text-2xl font-semibold text-onyx">
-                Under 10 seconds for the automated processing step
+              <p className="mt-5 text-base leading-8 text-steel">
+                The automated payroll processing step was reduced to{" "}
+                <strong>under 10 seconds</strong>.
               </p>
-              <p className="mt-2 text-base leading-8 text-steel">
-                An estimated 16–48 staff-hours, or approximately 2–6 staff
-                working days, were potentially recovered per payroll cycle.
+              <p className="mt-5 text-base leading-8 text-steel">
+                An estimated <strong>16–48 staff-hours</strong> were recovered
+                per payroll cycle.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                This represents approximately{" "}
+                <strong>2–6 staff working days</strong> potentially saved during
+                a monthly payroll run.
+              </p>
+              <p className="mt-5 text-base leading-8 text-steel">
+                The project demonstrates how integrating payroll automation with
+                employee-related workflows can reduce repetitive processing work
+                and improve operational efficiency.
               </p>
             </article>
           </div>
@@ -591,10 +696,22 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Customised for Your Business Operations"
+            title="CUSTOMISED FOR YOUR BUSINESS OPERATIONS"
             subheading="Your Workforce Structure. Your Business Rules. Your Software."
             summary="Every manpower and staffing company operates differently. Workforce size, employee categories, branch structure, payroll requirements and approval responsibilities can influence how employee management software should work."
           />
+          <p className="mt-5 text-base leading-8 text-steel">
+            A generic software solution may not accommodate every operational
+            requirement.
+          </p>
+          <p className="mt-5 text-base leading-8 text-steel">
+            Oglas AI approaches custom software development by understanding
+            your current processes and defining the functionality required to
+            support your business.
+          </p>
+          <p className="mt-5 text-base leading-8 text-steel">
+            Your solution can be designed around:
+          </p>
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {[
               [
@@ -645,9 +762,11 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Our Software Development Process"
+            title="OUR SOFTWARE DEVELOPMENT PROCESS"
             subheading="From Understanding Your Operations to Implementing the Right Solution"
-            summary="A successful manpower software project starts with understanding how your business currently operates. Oglas AI follows a structured development process to identify operational requirements, map workflows, develop the solution and validate its functionality before deployment."
+            summary={
+              "A successful manpower software project starts with understanding how your business currently operates.\n\nOglas AI follows a structured development process to identify operational requirements, map workflows, develop the solution and validate its functionality before deployment."
+            }
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {processSteps.map(([title, copy], index) => (
@@ -656,7 +775,7 @@ export default function ManpowerStaffingPage() {
                 className="rounded-2xl border border-brand/10 bg-pearl p-7"
               >
                 <span className="text-xs font-semibold tracking-[0.16em] text-champagne">
-                  0{index + 1}
+                  0{index + 1}.
                 </span>
                 <h3 className="mt-5 text-2xl font-semibold text-onyx">
                   {title}
@@ -676,7 +795,7 @@ export default function ManpowerStaffingPage() {
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <div className="max-w-4xl">
             <h2 className="text-4xl leading-[1.05] md:text-[3.2rem]">
-              Integration With Existing Business Systems
+              INTEGRATION WITH EXISTING BUSINESS SYSTEMS
             </h2>
             <h3 className="mt-6 text-2xl font-light leading-tight text-white md:text-[1.9rem]">
               Connect Your Existing HR, Attendance and Payroll Systems
@@ -684,23 +803,59 @@ export default function ManpowerStaffingPage() {
             <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Manpower companies may already use different systems to manage
               employee information, attendance, payroll and business operations.
+            </p>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Replacing every existing application is not always necessary.
             </p>
             <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Oglas AI assesses your current software environment and explores
               how compatible systems can work together through suitable
-              integrations. Depending on technical feasibility and project
-              requirements, integration opportunities may include ERP systems,
-              HR management applications, attendance management systems, payroll
-              applications, internal business databases and other compatible
-              business applications.
+              integrations.
+            </p>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
+              Depending on technical feasibility and project requirements,
+              integration opportunities may include:
+            </p>
+            <ul className="mt-6 grid gap-3 text-base leading-7 text-white/75">
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>Existing ERP systems.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>HR management applications.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>Attendance management systems.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>Payroll applications.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>Internal business databases.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald" />
+                <span>Other compatible business applications.</span>
+              </li>
+            </ul>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
+              For example, approved attendance information could be transferred
+              into a payroll workflow, while relevant employee records and
+              approval information could be made available through an employee
+              self-service portal.
             </p>
             <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Before implementation, we assess available integration methods,
               required data, system compatibility, access permissions and
-              data-handling requirements. The objective is to create a more
-              connected operating environment without introducing unnecessary
-              software complexity.
+              data-handling requirements.
+            </p>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
+              The objective is to create a more connected operating environment
+              without introducing unnecessary software complexity.
             </p>
           </div>
         </div>
@@ -708,10 +863,7 @@ export default function ManpowerStaffingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[960px] px-4">
-          <SectionTitle
-            title="Frequently Asked Questions"
-            summary="Answers to common questions about manpower management software, payroll automation, employee self-service and integrations."
-          />
+          <SectionTitle title="FREQUENTLY ASKED QUESTIONS" />
           <div className="mt-10 divide-y divide-black/10 rounded-2xl border border-black/10 bg-white">
             {faqs.map(([question, answer]) => (
               <details key={question} className="group p-6">
@@ -724,7 +876,11 @@ export default function ManpowerStaffingPage() {
                   </span>
                 </summary>
                 <p className="mt-4 max-w-3xl text-base leading-8 text-steel">
-                  {answer}
+                  {answer.split("\n\n").map((paragraph) => (
+                    <span key={paragraph} className="mb-4 block last:mb-0">
+                      {paragraph}
+                    </span>
+                  ))}
                 </p>
               </details>
             ))}
@@ -735,82 +891,105 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="Related Services & Insights"
+            title="RELATED SERVICES & INSIGHTS"
             subheading="Explore More Solutions for Connected Business Operations"
             summary="Manpower and staffing software often involves multiple connected business processes. Explore the related Oglas AI services and insights to understand how these technologies can support your operations."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            <Link
-              href="/employee-self-service-in-dubai-uae"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
-                ESS &amp; HR Portals
+                ESS &amp; HR Portal Development
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Employee information, document management, HR requests and
-                approvals.
+                Build employee self-service portals that organise employee
+                information, document management, HR requests and approvals.
               </p>
-            </Link>
-            <Link
-              href="/erp-software-company-in-dubai-uae"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+              <p className="mt-5">
+                Read more:{" "}
+                <ServiceLink href="/employee-self-service-in-dubai-uae">
+                  ESS &amp; HR Portals
+                </ServiceLink>
+              </p>
+            </article>
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
                 ERP &amp; Payroll Automation
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Employee records, attendance, leave, payroll, approvals and
-                reporting.
+                Connect employee records, attendance, leave, payroll, approvals
+                and reporting through customised ERP and payroll workflows.
               </p>
-            </Link>
-            <Link
-              href="/workflow-automation-in-dubai-uae"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+              <p className="mt-5">
+                Read more:{" "}
+                <ServiceLink href="/erp-software-company-in-dubai-uae">
+                  ERP &amp; Payroll Automation
+                </ServiceLink>
+              </p>
+            </article>
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
-                Workflow Automation Services
+                Workflow Automation
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Employee requests, approvals, notifications, document routing
-                and repetitive processes.
+                Automate employee requests, approvals, notifications, document
+                routing and repetitive internal processes.
               </p>
-            </Link>
-            <Link
-              href="/insights/erp-payroll-integration-uae"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+              <p className="mt-5">
+                Read more:{" "}
+                <ServiceLink href="/workflow-automation-in-dubai-uae">
+                  Workflow Automation Services
+                </ServiceLink>
+              </p>
+            </article>
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
-                ERP and Payroll Integration in the UAE
+                ERP and Payroll Integration in the UAE: A Practical Guide
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Connect HR, attendance, payroll and finance systems to improve
-                information flow.
+                Understand how businesses can connect HR, attendance, payroll
+                and finance systems to improve information flow and reduce
+                manual administration.
               </p>
-            </Link>
-            <Link
-              href="/insights/erp-implementation-checklist-for-uae-companies"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+              <p className="mt-5">
+                Read the article:{" "}
+                <ServiceLink href="/insights/erp-payroll-integration-uae">
+                  ERP and Payroll Integration in the UAE
+                </ServiceLink>
+              </p>
+            </article>
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
-                ERP Implementation Checklist
+                ERP Implementation &amp; Rollout Checklist for UAE Companies
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Plan ERP implementations, integrations, data and deployment.
+                Explore important considerations for planning ERP
+                implementations, reviewing integrations, organising data and
+                preparing for deployment.
               </p>
-            </Link>
-            <Link
-              href="/insights/erp-and-payroll-automation-building-an-ai-ready-data-foundation-for-uae-businesses"
-              className="rounded-2xl border border-brand/10 bg-white p-7"
-            >
+              <p className="mt-5">
+                Read the article:{" "}
+                <ServiceLink href="/insights/erp-implementation-checklist-for-uae-companies">
+                  ERP Implementation Checklist for UAE Companies
+                </ServiceLink>
+              </p>
+            </article>
+            <article className="rounded-2xl border border-brand/10 bg-white p-7">
               <h3 className="text-xl font-semibold text-onyx">
-                Building an AI-Ready Data Foundation
+                ERP &amp; Payroll Automation: Building an AI-Ready Data
+                Foundation
               </h3>
               <p className="mt-3 text-base leading-8 text-steel">
-                Understand how connected employee, payroll and operational
-                information supports future automation.
+                Discover how connected employee, payroll and operational
+                information can support more structured business data and future
+                automation opportunities.
               </p>
-            </Link>
+              <p className="mt-5">
+                Read the article:{" "}
+                <ServiceLink href="/insights/erp-and-payroll-automation-building-an-ai-ready-data-foundation-for-uae-businesses">
+                  Building an AI-Ready Data Foundation
+                </ServiceLink>
+              </p>
+            </article>
           </div>
         </div>
       </section>
@@ -818,20 +997,25 @@ export default function ManpowerStaffingPage() {
       <section className="bg-mesh overflow-hidden py-16 md:py-20">
         <div className="mx-auto flex w-full max-w-[1160px] flex-col gap-6 px-4 md:flex-row md:items-center md:justify-between">
           <div className="max-w-3xl">
-            <p className="pill-glass">Manpower &amp; staffing software</p>
             <h2 className="mt-5 text-4xl leading-[1.05] text-white md:text-[3.2rem]">
               Ready to Simplify Your Manpower Operations?
             </h2>
             <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
               Managing a growing workforce does not have to mean increasing
-              administrative work. Connect employee self-service, HR management,
-              payroll automation and operational workflows through custom
-              software designed around the way your business operates.
+              administrative work.
+            </p>
+            <p className="mt-5 text-base leading-8 text-white/75 md:text-lg">
+              Connect employee self-service, HR management, payroll automation
+              and operational workflows through custom software designed around
+              the way your business operates.
             </p>
             <p className="mt-4 text-base leading-8 text-white/75 md:text-lg">
               Whether you want to automate repetitive HR tasks, improve payroll
               processes or connect your existing business systems, Oglas AI can
               help you explore a practical solution based on your requirements.
+            </p>
+            <p className="mt-5 font-semibold text-white">
+              <strong>Discuss Your Software Requirements With Oglas AI</strong>
             </p>
           </div>
           <TalkToOglas
