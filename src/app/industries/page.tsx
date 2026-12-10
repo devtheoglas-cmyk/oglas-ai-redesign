@@ -207,6 +207,12 @@ export default function IndustriesPage() {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 ) : null}
+                {industry.slug === "manufacturing" ? (
+                  <Link href="/industries/manufacturing" className="content-link mt-6 inline-flex items-center gap-2 font-semibold">
+                    Explore manufacturing software
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>

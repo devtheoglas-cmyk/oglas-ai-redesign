@@ -29,6 +29,11 @@ export const staticPageSeo: Record<string, SeoEntry> = {
     description:
       "Custom software for UAE manpower companies, including employee self-service, payroll automation, document tracking and HR approval workflows.",
   },
+  "/industries/manufacturing": {
+    title: "Manufacturing Software Solutions in UAE | Oglas AI",
+    description:
+      "Custom manufacturing software for UAE industrial businesses. Connect production workflows, inventory, maintenance, ERP data and BI dashboards.",
+  },
   "/case-studies": {
     title: "Custom Software & AI Case Studies | Oglas AI",
     description:
