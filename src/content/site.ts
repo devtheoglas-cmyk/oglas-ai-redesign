@@ -39,11 +39,13 @@ export type NavItem = {
   label: string;
   /** Rendered as the services dropdown instead of a plain link. */
   servicesMenu?: boolean;
+  /** Rendered as the industries dropdown instead of a plain link. */
+  industriesMenu?: boolean;
 };
 
 export const navigation: NavItem[] = [
   { href: "/#services", label: "Services", servicesMenu: true },
-  { href: "/industries", label: "Industries" },
+  { href: "/industries", label: "Industries", industriesMenu: true },
   { href: "/case-studies", label: "Case Studies" },
   { href: "/insights", label: "Insights" },
   { href: "/about", label: "About" },

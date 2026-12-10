@@ -188,6 +188,7 @@ export default function IndustriesPage() {
             {industries.map((industry) => (
               <article
                 key={industry.slug}
+                id={industry.slug}
                 className="rounded-2xl border border-brand/10 bg-pearl p-7"
               >
                 <industry.icon className="h-8 w-8 text-emerald" />
