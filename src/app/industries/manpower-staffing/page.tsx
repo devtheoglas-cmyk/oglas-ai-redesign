@@ -13,7 +13,6 @@ import {
 import { FaqStructuredData } from "@/components/structured-data";
 import { PageHero } from "@/components/page-hero";
 import { TalkToOglas } from "@/components/talk-modal";
-import { SplitTitle } from "@/components/split-title";
 import { pageMetadata } from "@/lib/page-metadata";
 import { staticPageSeo } from "@/content/seo";
 
@@ -133,7 +132,7 @@ function SectionTitle({
     <div className="max-w-4xl">
       {eyebrow ? <p className="pill">{eyebrow}</p> : null}
       <h2 className="mt-6 text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-        <SplitTitle>{title}</SplitTitle>
+        {title}
       </h2>
       {subheading ? (
         <h3 className="mt-5 text-2xl font-light leading-tight text-onyx md:text-[1.9rem]">
@@ -168,6 +167,7 @@ export default function ManpowerStaffingPage() {
         faqs={faqs.map(([question, answer]) => ({ question, answer }))}
       />
       <PageHero
+        splitTitle={false}
         title="Custom Manpower & Staffing Software for UAE Businesses"
         summary="Managing a growing workforce involves more than maintaining employee records. Manpower and staffing companies need to coordinate employee information, HR requests, attendance, payroll, documents and internal approvals across different teams and locations."
       >
@@ -197,7 +197,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="REAL RESULTS FROM MANPOWER SOFTWARE PROJECTS"
+            title="Real Results From Manpower Software Projects"
             subheading="Measurable Improvements in HR and Payroll Operations"
             summary="Good software should make a measurable difference to everyday operations. Oglas AI's manpower-company projects demonstrate how employee self-service and workflow automation can reduce repetitive administrative work and improve processing efficiency."
           />
@@ -254,7 +254,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="CHALLENGES FACED BY MANPOWER & STAFFING COMPANIES"
+            title="Challenges Faced by Manpower & Staffing Companies"
             subheading="Managing a Large Workforce Shouldn't Mean More Manual Administration"
             summary={
               "As manpower and staffing companies grow, managing employee information and everyday operations can become increasingly difficult.\n\nHR teams may need to handle hundreds of employee queries, monitor document-related activities, follow up on approvals and coordinate information between different systems.\n\nWhen these activities depend heavily on spreadsheets, emails and manual communication, even routine processes can consume valuable time."
@@ -285,7 +285,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="CUSTOM SOFTWARE SOLUTIONS FOR MANPOWER & STAFFING OPERATIONS"
+            title="Custom Software Solutions for Manpower & Staffing Operations"
             subheading="Software That Connects Your Workforce Processes"
             summary={
               "Oglas AI develops customised software solutions that help manpower and staffing companies organise employee information, simplify HR administration and improve payroll and operational workflows.\n\nRather than forcing your business to adapt to a fixed software structure, we design the required functionality around your workforce, responsibilities and existing processes."
@@ -473,7 +473,7 @@ export default function ManpowerStaffingPage() {
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <div className="max-w-4xl">
             <h2 className="text-4xl leading-[1.05] md:text-[3.2rem]">
-              HOW CONNECTED MANPOWER SOFTWARE WORKS
+              How Connected Manpower Software Works
             </h2>
             <h3 className="mt-6 text-2xl font-light leading-tight text-white md:text-[1.9rem]">
               Bring Your Workforce Processes Into One Connected Workflow
@@ -492,7 +492,7 @@ export default function ManpowerStaffingPage() {
           <p className="mt-8 font-semibold text-white">
             Illustrative Workforce Management Workflow
           </p>
-          <div className="mt-12 grid gap-4 md:grid-cols-5">
+          <div className="mt-12 grid gap-8 pr-8 md:grid-cols-5 md:pr-0">
             {[
               [
                 "01",
@@ -522,7 +522,7 @@ export default function ManpowerStaffingPage() {
             ].map(([number, title, copy]) => (
               <article
                 key={number}
-                className="rounded-2xl border border-white/10 bg-white/5 p-6"
+                className="relative rounded-2xl border border-white/10 bg-white/5 p-6"
               >
                 <span className="text-xs font-semibold tracking-[0.16em] text-cyan">
                   {number}.
@@ -532,7 +532,10 @@ export default function ManpowerStaffingPage() {
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-white/70">{copy}</p>
                 {number !== "05" ? (
-                  <span className="mt-4 block text-white/70">↓</span>
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="absolute -right-6 top-1/2 h-5 w-5 -translate-y-1/2 text-white/70"
+                  />
                 ) : null}
               </article>
             ))}
@@ -548,7 +551,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="MANPOWER SOFTWARE CASE STUDIES"
+            title="Manpower Software Case Studies"
             subheading="Real Solutions. Measurable Operational Improvements."
             summary={
               "Oglas AI has worked on manpower-company projects focused on reducing repetitive HR administration and improving payroll processing.\n\nThese projects demonstrate how custom software can address specific operational problems rather than simply adding another application to the business."
@@ -696,7 +699,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="CUSTOMISED FOR YOUR BUSINESS OPERATIONS"
+            title="Customised for Your Business Operations"
             subheading="Your Workforce Structure. Your Business Rules. Your Software."
             summary="Every manpower and staffing company operates differently. Workforce size, employee categories, branch structure, payroll requirements and approval responsibilities can influence how employee management software should work."
           />
@@ -762,7 +765,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="OUR SOFTWARE DEVELOPMENT PROCESS"
+            title="Our Software Development Process"
             subheading="From Understanding Your Operations to Implementing the Right Solution"
             summary={
               "A successful manpower software project starts with understanding how your business currently operates.\n\nOglas AI follows a structured development process to identify operational requirements, map workflows, develop the solution and validate its functionality before deployment."
@@ -795,7 +798,7 @@ export default function ManpowerStaffingPage() {
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <div className="max-w-4xl">
             <h2 className="text-4xl leading-[1.05] md:text-[3.2rem]">
-              INTEGRATION WITH EXISTING BUSINESS SYSTEMS
+              Integration With Existing Business Systems
             </h2>
             <h3 className="mt-6 text-2xl font-light leading-tight text-white md:text-[1.9rem]">
               Connect Your Existing HR, Attendance and Payroll Systems
@@ -863,7 +866,7 @@ export default function ManpowerStaffingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[960px] px-4">
-          <SectionTitle title="FREQUENTLY ASKED QUESTIONS" />
+          <SectionTitle title="Frequently Asked Questions" />
           <div className="mt-10 divide-y divide-black/10 rounded-2xl border border-black/10 bg-white">
             {faqs.map(([question, answer]) => (
               <details key={question} className="group p-6">
@@ -891,7 +894,7 @@ export default function ManpowerStaffingPage() {
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
           <SectionTitle
-            title="RELATED SERVICES & INSIGHTS"
+            title="Related Services & Insights"
             subheading="Explore More Solutions for Connected Business Operations"
             summary="Manpower and staffing software often involves multiple connected business processes. Explore the related Oglas AI services and insights to understand how these technologies can support your operations."
           />

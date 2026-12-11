@@ -21,6 +21,7 @@ export function HeroBackdrop({ watermark = true }: { watermark?: boolean }) {
 type PageHeroProps = {
   eyebrow?: string;
   title: string;
+  splitTitle?: boolean;
   summary?: string;
   /** Extra hero copy and actions, rendered under the summary. */
   children?: ReactNode;
@@ -28,7 +29,7 @@ type PageHeroProps = {
   art?: ReactNode;
 };
 
-export function PageHero({ eyebrow, title, summary, children, art }: PageHeroProps) {
+export function PageHero({ eyebrow, title, summary, children, art, splitTitle = true }: PageHeroProps) {
   return (
     <section className="bg-mesh -mt-20 overflow-hidden">
       <HeroBackdrop watermark={!art} />
@@ -40,7 +41,7 @@ export function PageHero({ eyebrow, title, summary, children, art }: PageHeroPro
         <div className="max-w-3xl">
           {eyebrow ? <p className="pill-glass">{eyebrow}</p> : null}
           <h1 className="mt-7 text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.3rem]">
-            <SplitTitle>{title}</SplitTitle>
+            {splitTitle ? <SplitTitle>{title}</SplitTitle> : title}
           </h1>
           <ArrowRule className="mt-8 text-white/70" />
           {summary ? (
