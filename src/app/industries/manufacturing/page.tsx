@@ -498,7 +498,7 @@ export default function ManufacturingPage() {
           <p className="mt-8 text-base leading-8 text-white/75">
             A connected manufacturing environment can follow this structure:
           </p>
-          <div className="mt-12 grid gap-4 md:grid-cols-4">
+          <div className="mt-12 grid gap-8 pr-8 md:grid-cols-4 md:pr-0">
             {[
               [
                 "01",
@@ -523,7 +523,7 @@ export default function ManufacturingPage() {
             ].map(([number, title, copy]) => (
               <article
                 key={number}
-                className="rounded-2xl border border-white/10 bg-white/5 p-6"
+                className="relative rounded-2xl border border-white/10 bg-white/5 p-6"
               >
                 <span className="text-xs font-semibold tracking-[0.16em] text-cyan">
                   {number}.
@@ -535,7 +535,10 @@ export default function ManufacturingPage() {
                   {copy}
                 </Paragraphs>
                 {number !== "04" ? (
-                  <span className="mt-4 block text-white/70">↓</span>
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="absolute -right-6 top-1/2 h-5 w-5 -translate-y-1/2 text-white/70"
+                  />
                 ) : null}
               </article>
             ))}
