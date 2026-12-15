@@ -2,7 +2,8 @@ import type { MetadataRoute } from "next";
 
 const baseUrl = "https://www.oglas-ai.com";
 const publicCrawlerAccess = {
-  allow: "/",
+  allow: ["/", "/cdn-cgi/image/"],
+  disallow: "/cdn-cgi/",
 };
 
 export default function robots(): MetadataRoute.Robots {
