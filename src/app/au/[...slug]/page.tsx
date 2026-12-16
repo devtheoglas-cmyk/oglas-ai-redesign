@@ -31,14 +31,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = auServices.find((item) => item.path.replace(/^\/au\//, "").replace(/\/$/, "") === key);
   if (service) return auMetadata(`${service.title} Australia | Oglas AI`, service.summary, service.path);
   const support = {
-    services: [auSupportPages.services, "/au/services/"],
-    "how-we-work": [auSupportPages.how, "/au/how-we-work/"],
-    "case-studies": [auSupportPages.cases, "/au/case-studies/"],
-    pricing: [auSupportPages.pricing, "/au/pricing/"],
-    "privacy-and-data-security": [auSupportPages.privacy, "/au/privacy-and-data-security/"],
-    industries: [auSupportPages.industries, "/au/industries/"],
-    faq: [auSupportPages.faq, "/au/faq/"],
-    contact: [auSupportPages.contact, "/au/contact/"],
+    services: [auSupportPages.services, "/au/services"],
+    "how-we-work": [auSupportPages.how, "/au/how-we-work"],
+    "case-studies": [auSupportPages.cases, "/au/case-studies"],
+    pricing: [auSupportPages.pricing, "/au/pricing"],
+    "privacy-and-data-security": [auSupportPages.privacy, "/au/privacy-and-data-security"],
+    industries: [auSupportPages.industries, "/au/industries"],
+    faq: [auSupportPages.faq, "/au/faq"],
+    contact: [auSupportPages.contact, "/au/contact"],
   } as const;
   const item = support[key as keyof typeof support];
   return item ? auMetadata(item[0].title, item[0].description, item[1]) : {};
