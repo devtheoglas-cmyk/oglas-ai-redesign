@@ -67,9 +67,9 @@ export const staticPageSeo: Record<string, SeoEntry> = {
 
 export const serviceSeo: Record<string, SeoEntry> = {
   "custom-software-development-services-in-dubai-uae": {
-    title: "Custom Software Development in Dubai | Oglas AI",
+    title: "Custom Software Development Company in Dubai | Oglas AI",
     description:
-      "Oglas AI delivers custom software development in Dubai, including ERP, CRM, business applications, portals, integrations and AI solutions for UAE businesses.",
+      "Oglas AI provides custom software development services in Dubai, building business applications, ERP, CRM and custom enterprise software for businesses across the UAE.",
   },
   "erp-software-company-in-dubai-uae": {
     title: "ERP Software Development Company in Dubai | Oglas AI",

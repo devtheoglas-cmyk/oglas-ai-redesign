@@ -729,7 +729,7 @@ const customSoftwareCapabilities = [
   {
     title: "Custom ERP & Business Management Systems",
     description:
-      "Connect business functions such as HR, payroll, finance, operations, inventory, reporting, and approvals within systems designed around your processes.",
+      "Connect functions such as HR, payroll, finance, operations, inventory, reporting and approvals within software designed around your business processes.",
     icon: CircuitBoard,
   },
   {
@@ -1094,7 +1094,7 @@ const customSoftwareFaqs = [
   {
     question: "Does Oglas AI provide custom software development services in Dubai and the UAE?",
     answer:
-      "Yes, Oglas AI provides custom software development services for businesses in Dubai and across the UAE. We develop tailored business applications, ERP and CRM systems, employee and customer portals, and software integrations based on each organization's workflows, existing systems and operational requirements.",
+      "Yes. Oglas AI is a Dubai-based custom software development company serving businesses across the UAE. We build tailored business applications, ERP and CRM systems, employee and customer portals, custom enterprise software and integrations based on each organisation's workflows, existing systems and operational requirements.",
   },
 ];
 
@@ -1262,8 +1262,7 @@ function CustomSoftwareServiceStructuredData() {
     "@id": `${baseUrl}/custom-software-development-services-in-dubai-uae#service`,
     name: "Custom Software Development",
     serviceType: "Custom Software Development",
-    description:
-      "Oglas AI develops custom software solutions for businesses in Dubai, the UAE, and beyond — combining business applications, integrations, automation, and practical AI into software designed around real operations.",
+    description: serviceSeo["custom-software-development-services-in-dubai-uae"].description,
     provider: {
       "@type": "Organization",
       "@id": `${baseUrl}/#organization`,
@@ -1321,7 +1320,7 @@ function CustomSoftwarePage() {
             them — not force them into a rigid process.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-7 text-white/85">
-            As a custom software development company in Dubai, Oglas AI builds tailored business applications, ERP and CRM systems, portals, and integrations for businesses across the UAE. We design each solution around your existing workflows, business rules and operational requirements.
+            As a custom software development company in Dubai, Oglas AI builds tailored business applications, ERP and CRM systems, employee and customer portals, and software integrations for businesses across the UAE. We also develop custom enterprise software for organisations that need connected systems shaped around their workflows, business rules and operational requirements.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
@@ -1434,10 +1433,10 @@ function CustomSoftwarePage() {
             What We Build
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Custom Software Development Dubai Businesses Can Rely On"}</SplitTitle>
+            <SplitTitle>{"Custom Software Development for Dubai and UAE Businesses"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
-            From individual business applications to connected enterprise systems, we deliver tailored software solutions for Dubai businesses based on their specific operational requirements.
+            From individual business applications to connected enterprise systems, Oglas AI provides custom software development for Dubai and UAE businesses. Each solution is planned around the workflows, users, data and integrations required for the organisation&apos;s operations.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
@@ -1452,13 +1451,19 @@ function CustomSoftwarePage() {
                   <h3 className="mt-5 text-base font-semibold text-onyx">
                     {item.title}
                   </h3>
+                  {item.title === "Custom ERP & Business Management Systems" ? (
+                    <div className="mt-3 space-y-4 text-sm leading-7 text-steel">
+                      <p>{item.description}</p>
+                      <p>These connected systems can support a broader custom enterprise software environment, helping departments work with shared information and coordinated workflows.</p>
+                      <p>For employee, attendance, payroll and approval workflows, explore our <Link className="content-link" href="/erp-software-company-in-dubai-uae">ERP and payroll automation solutions</Link>.</p>
+                    </div>
+                  ) : (
                   <p className="mt-3 text-sm leading-7 text-steel">
-                    {item.title === "Custom ERP & Business Management Systems" ? (
-                      <>Connect business functions such as HR, payroll, finance, operations, inventory, reporting, and approvals within systems designed around your processes. For employee, attendance, payroll and approval workflows, explore our <Link className="content-link" href="/erp-software-company-in-dubai-uae">ERP and payroll automation solutions</Link>.</>
-                    ) : item.title === "Workflow Management Systems" ? (
+                    {item.title === "Workflow Management Systems" ? (
                       <>Digitize approvals, assignments, notifications, escalations, validations, and recurring operational processes. For dedicated approval, notification, document-routing and repetitive-process solutions, explore our <Link className="content-link" href="/workflow-automation-in-dubai-uae">workflow automation services</Link>.</>
                     ) : item.description}
                   </p>
+                  )}
                   {item.title === "Custom Business Applications" ? (
                     <p className="mt-4 text-sm leading-7 text-steel">
                       Need a solution tailored to your workflows? <Link className="content-link" href="/build">Explore the Oglas AI Build Lab</Link>.
@@ -1701,7 +1706,9 @@ function CustomSoftwarePage() {
           <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
             Different industries operate with different workflows,
             terminology, compliance requirements, and operational priorities.
-            Our software approach is designed around those differences.
+          </p>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
+            Our custom software development work in the UAE focuses on building applications and connected enterprise systems around these differences, helping businesses manage their industry-specific operations, teams and information more effectively.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
