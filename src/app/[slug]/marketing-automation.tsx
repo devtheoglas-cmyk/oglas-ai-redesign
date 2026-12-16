@@ -40,12 +40,12 @@ const capabilities: { icon: LucideIcon; title: string; copy: string }[] = [
   {
     icon: Database,
     title: "CRM Automation",
-    copy: "Use CRM automation solutions in Dubai and across the UAE to manage lead updates, pipeline stages, task assignments, follow-up reminders and notifications. Build workflows around your existing CRM and sales process.",
+    copy: "Businesses looking for a CRM automation agency in Dubai need workflows that support their existing CRM and sales processes. Oglas AI builds CRM automation around lead updates, pipeline stages, task assignments, follow-up reminders, and notifications.",
   },
   {
     icon: ListChecks,
     title: "Lead Qualification & Follow-Up",
-    copy: "Use sales automation solutions in Dubai and across the UAE to streamline lead qualification, enquiry assignment and sales follow-ups. We build automated workflows that help businesses assign leads, trigger follow-up tasks and notifications, and manage enquiries consistently throughout the sales pipeline.",
+    copy: "Use sales automation in Dubai and across the UAE to streamline lead qualification, enquiry assignment, and sales follow-ups. Oglas AI builds automated workflows that help businesses assign leads, trigger follow-up tasks and notifications, and manage enquiries consistently throughout the sales pipeline.",
   },
   {
     icon: Mail,
@@ -265,12 +265,7 @@ export function MarketingAutomationPage() {
               around the way your business works.
             </p>
             <p className="mt-6 max-w-2xl text-base leading-8 text-white/85 md:text-lg">
-              Oglas AI is a marketing automation agency in Dubai, helping
-              businesses across the UAE connect their marketing and sales
-              processes. We design customized workflows for lead capture, lead
-              routing, CRM updates, lead qualification, email and WhatsApp
-              communication, and campaign reporting, built around your existing
-              systems and business requirements.
+              As a marketing automation agency in Dubai, Oglas AI provides marketing automation services for businesses across the UAE. We connect marketing and sales processes through customized workflows for lead capture, lead routing, CRM updates, lead qualification, email and WhatsApp communication, and campaign reporting, built around your existing systems and business requirements.
             </p>
             <Link href="/contact" className="btn btn-light mt-9">
               Book a Free Consultation
@@ -435,10 +430,7 @@ export function MarketingAutomationPage() {
           </h2>
           <div className="space-y-5 text-base leading-8 text-white/90 md:text-lg">
             <p>
-              Every business manages leads and marketing processes differently.
-              Lead sources, qualification criteria, sales teams, CRM stages,
-              follow-up processes, communication channels, and reporting
-              requirements can all affect how an automation system should work.
+              Every business manages leads and marketing processes differently. When evaluating marketing automation software in Dubai, businesses need to consider their lead sources, qualification criteria, sales teams, CRM stages, follow-up processes, communication channels, and reporting requirements.
             </p>
             <p>
               Oglas AI develops{" "}
@@ -497,7 +489,7 @@ export function MarketingAutomationPage() {
             <SplitTitle>{"AI Marketing Automation in Dubai & UAE: 24/7 Meta Ads Monitoring"}</SplitTitle>
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
-            <p>AI marketing automation helps businesses monitor advertising campaigns, review performance signals and support optimization decisions with less reliance on manual checks.</p>
+            <p>AI marketing automation in the UAE can help businesses monitor advertising campaigns, review performance signals, and support optimization decisions with less reliance on manual checks.</p>
             <p>Oglas AI developed a marketing agent that monitors Meta Ads performance around the clock, reviews campaign signals and supports optimization decisions based on live performance patterns.</p>
             <div>
               <h3 className="text-xl font-normal text-onyx">Key capabilities</h3>

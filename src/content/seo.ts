@@ -87,9 +87,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
     "Explore workflow automation services in Dubai and the UAE. Oglas AI automates approvals, document routing, notifications, task assignments and repetitive business processes.",
 },
   "marketing-automation-agency-in-dubai-uae": {
-    title: "Marketing Automation Agency in Dubai & UAE | Oglas AI",
+    title: "Marketing Automation Agency in Dubai | Oglas AI",
     description:
-      "Marketing automation agency in Dubai helping UAE businesses connect lead capture, CRM updates, WhatsApp follow-ups, campaign workflows and reporting.",
+      "Oglas AI provides marketing automation services in Dubai for UAE businesses, connecting lead capture, CRM updates, sales follow-ups and campaign reporting.",
   },
   "employee-self-service-in-dubai-uae": {
     title: "Employee Self Service Software in UAE | Oglas AI",
