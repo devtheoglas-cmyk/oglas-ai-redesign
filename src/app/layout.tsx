@@ -6,6 +6,7 @@ import { StructuredData } from "@/components/structured-data";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { staticPageSeo } from "@/content/seo";
+import { RegionalCopy } from "@/components/regional-copy";
 import "./globals.css";
 
 const googleTagManagerId = "GTM-KS9QHLW9";
@@ -98,7 +99,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             title="Google Tag Manager"
           />
         </noscript>
-        <StructuredData />
+        <RegionalCopy australia="">
+          <StructuredData />
+        </RegionalCopy>
         <SiteHeader />
         <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
         <SiteFooter />
