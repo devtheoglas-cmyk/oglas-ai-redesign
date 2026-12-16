@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/content/site";
 import { getPublishedPosts } from "@/sanity/lib/posts";
+import australiaSitemap from "./au/sitemap";
 
 const baseUrl = "https://www.oglas-ai.com";
 
@@ -22,16 +23,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/privacy",
   ];
 
-  return [
+  const entries: MetadataRoute.Sitemap = [
     ...staticRoutes.map((route) => ({
       url: `${baseUrl}${route}`,
     })),
     ...services.map((service) => ({
       url: `${baseUrl}/${service.slug}`,
     })),
-    ...posts.map((post) => ({
-      url: `${baseUrl}/insights/${post.slug}`,
-      lastModified: new Date(post.contentUpdatedAt || post.date),
-    })),
+    ...posts.map((post) => {
+      const lastModified = new Date(post.contentUpdatedAt || post.date);
+      return {
+        url: `${baseUrl}/insights/${post.slug}`,
+        ...(Number.isNaN(lastModified.getTime()) ? {} : { lastModified }),
+      };
+    }),
+    ...australiaSitemap(),
   ];
+
+  return [...new Map(entries.map((entry) => [entry.url, entry])).values()];
 }

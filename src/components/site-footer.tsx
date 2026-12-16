@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
 import { OglasBrandmark } from "@/components/oglas-logo";
 import { company, navigation, services } from "@/content/site";
+import { RegionalCopy } from "@/components/regional-copy";
 
 const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/oglas_ai/", icon: "instagram" },
@@ -53,7 +54,9 @@ export function SiteFooter() {
         <div>
           <BrandMark />
           <p className="mt-10 max-w-md text-2xl font-light leading-9 text-white/90">
-            {company.positioning}
+            <RegionalCopy australia="Custom software and AI solutions partner for Australian businesses building smarter operations.">
+              {company.positioning}
+            </RegionalCopy>
           </p>
           <a
             href={`mailto:${company.email}`}
@@ -129,7 +132,7 @@ export function SiteFooter() {
       <div className="border-t border-white/15 py-6">
         <div className="mx-auto flex w-full max-w-[1160px] flex-col gap-3 px-4 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <span>© {new Date().getFullYear()} Oglas AI. All rights reserved.</span>
-          <span>Dubai, UAE. Built for global operations.</span>
+          <span><RegionalCopy australia="Built for Australian businesses and global operations.">Dubai, UAE. Built for global operations.</RegionalCopy></span>
         </div>
       </div>
     </footer>

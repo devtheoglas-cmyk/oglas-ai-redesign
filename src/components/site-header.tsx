@@ -292,7 +292,7 @@ export function SiteHeader() {
               <div className="bg-mesh hidden flex-col overflow-hidden rounded-[1.4rem] p-7 lg:flex">
                 <p className="pill-glass self-start">{servicesIntro.eyebrow}</p>
                 <p className="mt-6 text-[1.75rem] text-white">
-                  <SplitTitle>{servicesIntro.title}</SplitTitle>
+                  <SplitTitle>{pathname === "/au" || pathname.startsWith("/au/") ? "Custom Software & AI Solutions for Australian Businesses" : servicesIntro.title}</SplitTitle>
                 </p>
                 <p className="mt-5 text-sm leading-6 text-white/80">{servicesIntro.summary}</p>
               </div>
