@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 
 const sections = [
   {
-    "title": "AI CHATBOT SOLUTIONS FOR BUSINESS OPERATIONS",
+    "title": "AI Chatbot Solutions for Business Operations",
     "supporting": "Make Business Knowledge Easier to Access",
     "intro": [
       "Businesses regularly handle questions about company policies, products, services and internal procedures. When information is scattered across documents and systems, finding accurate answers can take time and increase the workload on support teams.",
@@ -42,7 +42,7 @@ const sections = [
     ]
   },
   {
-    "title": "AI CHATBOT DEVELOPMENT CAPABILITIES",
+    "title": "AI Chatbot Development Capabilities",
     "supporting": "Built for Relevant Answers and Controlled Responses",
     "intro": [
       "Effective AI chatbot development involves more than generating conversational responses. It requires relevant knowledge retrieval, contextual understanding and response controls that reflect your business requirements."
@@ -75,7 +75,7 @@ const sections = [
     ]
   },
   {
-    "title": "HOW AI CHATBOTS & KNOWLEDGE ASSISTANTS WORK",
+    "title": "How AI Chatbots & Knowledge Assistants Work",
     "supporting": "From User Questions to Relevant Business Answers",
     "intro": [
       "Our AI chatbot development process brings together user questions, approved knowledge sources and configured business rules to support relevant responses through conversational AI."
@@ -108,7 +108,7 @@ const sections = [
     ]
   },
   {
-    "title": "CUSTOM AI CHATBOT DEVELOPMENT IN DUBAI",
+    "title": "Custom AI Chatbot Development in Dubai",
     "supporting": "Designed Around Your Business Requirements",
     "intro": [
       "Every organization has different knowledge sources, users and communication requirements. Oglas AI provides custom chatbot development for businesses in Dubai and across the UAE, building solutions around your business operations, approved information sources and user needs."
@@ -141,7 +141,7 @@ const sections = [
     ]
   },
   {
-    "title": "AI CHATBOTS & KNOWLEDGE ASSISTANTS FAQs",
+    "title": "AI Chatbots & Knowledge Assistants FAQs",
     "intro": [],
     "items": [
       {
@@ -219,7 +219,7 @@ export function ChatbotsKnowledgePage() {
       <FaqStructuredData faqs={faqs} />
       <ServicePageStructuredData slug="ai-chatbot-development-in-dubai-uae" />
       <PageHero
-        eyebrow="AI ASSISTANCE"
+        eyebrow="AI Assistance"
         title="AI Chatbot Development & Knowledge Assistants in Dubai & UAE"
         summary="Oglas AI is an AI chatbot development company in Dubai, building custom AI chatbots and knowledge assistants for businesses across the UAE. Our custom chatbot development services help employees and customers access company information, manage enquiries and receive relevant answers using approved business knowledge, defined policies and escalation workflows."
       >
