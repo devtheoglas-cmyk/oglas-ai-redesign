@@ -54,14 +54,14 @@ const capabilities: Card[] = [
     title: "Device Integration",
     copy: [
       "Connect sensors, weather stations, gateways and other industrial devices through APIs, Modbus, MQTT, HTTP, serial gateways or vendor SDKs.",
-      "Our IoT device integration approach allows different hardware brands and device types to report into one connected system.",
+      "Our IoT integration solutions allow different hardware brands and device types to communicate through supported protocols and interfaces, bringing their readings and device information into one connected system.",
     ],
   },
   {
     icon: Gauge,
     title: "Live Monitoring Dashboard",
     copy: [
-      "Monitor sites, devices and readings from one industrial IoT dashboard.",
+      "Monitor sites, devices and readings through IoT monitoring solutions designed to provide a centralized view of connected equipment and operational conditions.",
       "See real-time device status, locations, readings and operational conditions through a clear monitoring interface.",
     ],
   },
@@ -70,7 +70,7 @@ const capabilities: Card[] = [
     title: "Automated Alerting",
     copy: [
       "Define transparent rules that turn readings into risk levels such as green, yellow, orange and red.",
-      "Automated alerts can trigger warning lights, intercom announcements, email or SMS notifications when defined conditions are reached.",
+      "These IoT automation solutions can trigger warning lights, intercom announcements, email or SMS notifications when predefined operating conditions are reached.",
     ],
   },
   {
@@ -373,7 +373,7 @@ export const industrialIotFaqs = [
   {
     question: "What are Industrial IoT solutions?",
     answer:
-      "Industrial IoT solutions connect industrial devices such as sensors, weather stations, gateways, warning lights and intercoms to software systems that collect data, monitor conditions, apply rules, trigger alerts and maintain historical records.",
+      "Industrial IoT solutions connect industrial devices such as sensors, weather stations, gateways, warning lights and intercoms to software systems that collect data, monitor conditions, apply operational rules, trigger alerts and maintain historical records. These IoT solutions help businesses in Dubai and across the UAE manage connected equipment and industrial monitoring requirements.",
   },
   {
     question: "Can Oglas AI integrate with our existing industrial hardware?",
@@ -519,14 +519,17 @@ export function IndustrialIotPage() {
             </p>
             <div className="mt-6 max-w-2xl space-y-4 text-base leading-8 text-white/85 md:text-lg">
               <p>
-                Oglas AI builds industrial IoT solutions that connect field hardware such as
-                sensors, weather stations, gateways, intercoms, warning lights and display screens
-                to one live system.
+                Oglas AI develops industrial IoT solutions in Dubai that connect field hardware
+                such as sensors, weather stations, gateways, intercoms, warning lights and display
+                screens to one connected system. Our IoT solutions are designed to bring device
+                data, monitoring and operational visibility together.
               </p>
               <p>
-                Our industrial IoT integration services bring device data, monitoring, safety
-                rules, alerts and reporting together for businesses in Dubai, Abu Dhabi and across
-                the UAE.
+                Our industrial IoT integration services connect device data, monitoring systems,
+                safety rules, alerts and reporting for businesses in Dubai and across the UAE.
+                Whether you need industrial IoT monitoring, device integration or automated safety
+                alerts, the system is designed around your sites, equipment and operational
+                requirements.
               </p>
               <p>
                 The system watches every reading, identifies changes, alerts the right people or
@@ -571,8 +574,9 @@ export function IndustrialIotPage() {
               and unclear audit history can make industrial monitoring difficult to manage.
             </p>
             <p>
-              Oglas AI replaces fragmented processes with connected industrial IoT monitoring
-              solutions.
+              Oglas AI connects fragmented processes through industrial IoT monitoring solutions
+              that collect device readings, apply defined rules and provide connected operational
+              visibility.
             </p>
             <p>
               Readings are collected automatically, checked against defined rules and turned into
@@ -598,9 +602,9 @@ export function IndustrialIotPage() {
           <div className={`mt-6 max-w-3xl space-y-4 ${bodyCopy}`}>
             <p>We build the <a className="content-link" href="/custom-software-development-services-in-dubai-uae">software layer</a> around your devices, sites and safety rules.</p>
             <p>
-              Whether you are working with existing hardware or introducing new devices, our
-              industrial IoT systems can bring different equipment and data sources into one
-              operational environment.
+              Whether you are working with existing hardware or introducing new devices, our IoT
+              solutions in the UAE can bring different equipment and data sources into one
+              connected operational environment through customized IoT integration solutions.
             </p>
           </div>
 
@@ -745,9 +749,11 @@ export function IndustrialIotPage() {
             <SplitTitle>{"Where Industrial IoT Integration Fits"}</SplitTitle>
           </h2>
           <p className={`mt-6 max-w-3xl ${bodyCopy}`}>
-            Our <Strong>industrial IoT integration services</Strong> can support different
-            operational environments where connected monitoring, safety alerts and historical data
-            are important.
+            Businesses evaluating industrial IoT companies in Dubai and across the UAE need
+            solutions that can connect existing devices, monitor operating conditions, deliver
+            safety alerts and maintain historical data. Oglas AI provides industrial IoT
+            integration solutions for different operational environments where connected
+            monitoring and equipment visibility are important.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

@@ -97,9 +97,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Oglas AI provides employee self-service software and HR portal services in the UAE, helping businesses manage employee records, documents, leave requests and approvals.",
   },
   "industrial-iot-companies-in-dubai-uae": {
-    title: "IoT Solutions in Dubai & the UAE | Oglas AI",
+    title: "Industrial IoT Solutions in Dubai | Oglas AI",
     description:
-      "Oglas AI builds IoT solutions in Dubai and the UAE, connecting devices, monitoring systems, safety alerts, dashboards and reporting.",
+      "Oglas AI delivers industrial IoT solutions in Dubai and across the UAE, connecting sensors, gateways and field devices with live monitoring, automated alerts and reporting.",
   },
   "ai-powered-dashboards-in-dubai-uae": {
     title: "AI powered Dashboard Services Dubai | Oglas AI",
