@@ -6,8 +6,8 @@ import { TalkToOglas } from "@/components/talk-modal";
 import { InlineContentLink } from "@/components/inline-content-link";
 
 const capabilities = [
-  ["Invoice and Form Data Extraction", "Extract relevant fields from invoices and business forms and organize the information into structured digital records. This helps reduce repetitive manual data entry and gives teams a more consistent way to work with incoming document information."],
-  ["Automated Document Classification", "Identify and categorize documents according to their content and predefined business requirements. Classification helps organize incoming files and direct them towards the appropriate processing steps or responsible teams."],
+  ["Invoice and Form Data Extraction", "AI document extraction helps businesses in Dubai identify relevant fields from invoices and business forms and organize the information into structured digital records. This reduces repetitive manual data entry and gives teams a more consistent way to work with incoming document information."],
+  ["Automated Document Classification", "Businesses evaluating the best AI document classification software in the UAE should consider how effectively it identifies and categorizes documents according to their content and predefined business requirements. Oglas AI configures document classification workflows to organize incoming files and direct them towards the appropriate processing steps or responsible teams."],
   ["Document Validation and Missing-Information Checks", "Configure validation checks to identify missing fields and potential inconsistencies in submitted documents. These checks help teams recognize information that requires attention before documents move further through the workflow."],
   ["Document Approval and Routing", "Organize document-related workflows by directing files to the appropriate department, manager or reviewer. Routing can be structured around your internal responsibilities and approval requirements."],
   ["Human Review and Exception Handling", "Keep human review involved when documents contain missing information, inconsistencies or details that require further verification. This allows responsible team members to assess exceptions instead of relying entirely on automated processing."],
@@ -22,13 +22,13 @@ const workflowStages = [
 ] as const;
 
 const requirements = [
-  ["Built Around Your Document Requirements", "Define how documents should be classified, which information needs to be extracted, what details require validation and where documents should be routed."],
+  ["Built Around Your Document Requirements", "Define how documents should be classified, which information needs to be extracted, what details require validation and where documents should be routed. For businesses evaluating AI document search software in Dubai, document retrieval requirements and authorized access to stored information can also be assessed during project discovery."],
   ["Designed for Your Business Workflows", "Configure document categories, required fields, validation checks and review responsibilities according to your internal processes."],
   ["Connected with Existing Business Systems", "Where technically suitable, document processing solutions can be designed to work alongside existing ERP, finance, HR and payroll systems or other operational systems."],
 ] as const;
 
 const industries = [
-  ["Finance and Accounting", "Support document-related activities involving invoices and business forms by extracting relevant information, organizing records and identifying missing details that require further review."],
+  ["Finance and Accounting", "Support finance and accounting workflows in the UAE by extracting relevant information from invoices and business forms, organizing records and identifying missing details that require further review."],
   ["Human Resources", "Support employee-related document workflows through document classification, information extraction and missing-information checks based on the organization's HR requirements."],
   ["Logistics and Supply Chain", "Help organize operational documents and support structured information extraction, classification and routing across relevant departments."],
   ["Healthcare Operations", "Support document-related administrative processes through organized information extraction, classification and review workflows, subject to the organization's requirements and applicable data-handling obligations."],
@@ -108,9 +108,9 @@ export function DocumentProcessingPage() {
       <FaqStructuredData faqs={faqs} />
       <ServicePageStructuredData slug="ai-powered-document-processing-in-dubai-uae" />
       <PageHero
-        eyebrow="DOCUMENT INTELLIGENCE"
+        eyebrow="Document Intelligence"
         title="AI Document Processing"
-        summary="Oglas AI develops custom AI document processing solutions that help businesses extract information, classify documents, identify missing details and route files to the right departments. Designed around your business workflows, these solutions help reduce repetitive data entry and support faster document review while maintaining human oversight where it matters."
+        summary="Oglas AI develops AI document processing solutions for businesses in the UAE and Dubai, helping teams extract information, classify documents, identify missing details and route files to the right departments. Built around your business workflows, these solutions help reduce repetitive data entry and support faster document review while maintaining human oversight wherever verification is required."
       >
         <TalkToOglas className="btn btn-light mt-8" defaultProjectType="AI Document Processing">
           Book a Free Consultation <ArrowRight className="h-4 w-4" />
@@ -119,10 +119,10 @@ export function DocumentProcessingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="Reduce Manual Document Handling">AI DOCUMENT PROCESSING SOLUTIONS FOR BUSINESS OPERATIONS</SectionTitle>
+          <SectionTitle supporting="Reduce Manual Document Handling">AI Document Processing Solutions for Business Operations</SectionTitle>
           <div className="mt-12 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>Businesses regularly handle invoices, forms and other operational documents that require information extraction, classification, verification and review. When these activities depend heavily on manual work, teams spend valuable time entering data, checking details and organizing documents.</p>
-            <p>AI document processing helps bring these activities into <a className="content-link" href="/workflow-automation-in-dubai-uae">structured digital workflows</a>. It can extract relevant information, categorize documents, flag missing details and direct files to the appropriate department for further action.</p>
+            <p>Intelligent document processing helps UAE businesses bring these activities into <a className="content-link" href="/workflow-automation-in-dubai-uae">structured digital workflows</a>. It can extract relevant information, categorize documents, flag missing details and direct files to the appropriate department for further action.</p>
             <p>Oglas AI develops document processing solutions around your business requirements, helping teams manage repetitive document-related tasks more efficiently while keeping human review involved wherever verification or decision-making is required.</p>
           </div>
         </div>
@@ -130,10 +130,10 @@ export function DocumentProcessingPage() {
 
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="Process Business Documents with Greater Consistency">INTELLIGENT DOCUMENT PROCESSING CAPABILITIES</SectionTitle>
+          <SectionTitle supporting="Process Business Documents with Greater Consistency">Intelligent Document Processing Capabilities</SectionTitle>
           <div className="mt-12 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
-            <p>An effective document processing solution involves more than extracting text from files. It needs to identify relevant information, recognize document categories, check required details and support the next steps in your business workflow.</p>
-            <p>Oglas AI develops AI-powered capabilities to support these document-related activities based on your operational requirements.</p>
+            <p>An effective intelligent document processing solution involves more than extracting text from files. It needs to identify relevant information, recognize document categories, check required details and support the next steps in your business workflow.</p>
+            <p>Oglas AI develops intelligent document processing solutions for UAE businesses, configuring AI-powered capabilities around document types, information requirements and operational workflows.</p>
           </div>
           <div className="mt-12"><Cards items={capabilities} /></div>
           <p className="mt-10 max-w-3xl text-base leading-8 text-steel md:text-lg">Available capabilities, validation rules and review workflows are confirmed during requirements discovery and depend on the agreed project scope.</p>
@@ -142,8 +142,8 @@ export function DocumentProcessingPage() {
 
       <section className="bg-onyx py-20 text-white md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle dark supporting="From Document Intake to Organized Business Workflows">HOW AI DOCUMENT PROCESSING WORKS</SectionTitle>
-          <p className="mt-12 max-w-3xl text-base leading-8 text-white/80 md:text-lg">AI document processing can bring multiple document-related activities into a coordinated workflow. The processing stages are configured according to the document types, information requirements and internal procedures of your business.</p>
+          <SectionTitle dark supporting="From Document Intake to Organized Business Workflows">How AI Document Processing Works</SectionTitle>
+          <p className="mt-12 max-w-3xl text-base leading-8 text-white/80 md:text-lg">AI document processing in Dubai and across the UAE can bring multiple document-related activities into a coordinated workflow. The processing stages are configured according to the document types, information requirements and internal procedures of your business.</p>
           <div className="mt-12"><Cards items={workflowStages} dark /></div>
           <p className="mt-10 max-w-3xl text-base leading-8 text-white/80 md:text-lg">The exact processing sequence, decision points and system behaviour depend on the selected capabilities and your organization&apos;s operating requirements.</p>
         </div>
@@ -151,10 +151,10 @@ export function DocumentProcessingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="Designed for Your Documents and Business Systems">CUSTOM AI DOCUMENT PROCESSING SOLUTIONS BUILT AROUND YOUR REQUIREMENTS</SectionTitle>
+          <SectionTitle supporting="Designed for Your Documents and Business Systems">Custom AI Document Processing Solutions Built Around Your Requirements</SectionTitle>
           <div className="mt-12 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>Every business works with different document types, information requirements and internal procedures. A document processing solution needs to reflect these differences rather than forcing every department to follow the same workflow.</p>
-            <p>Oglas AI develops custom AI document processing solutions based on the way your organization receives, reviews and manages documents.</p>
+            <p>Oglas AI develops custom AI document processing solutions for businesses in Dubai and across the UAE, based on the way each organization receives, reviews and manages documents.</p>
           </div>
           <div className="mt-12"><Cards items={requirements} /></div>
           <div className="mt-10 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
@@ -166,7 +166,7 @@ export function DocumentProcessingPage() {
 
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="Document Processing Solutions for Industry-Specific Operations">AI DOCUMENT PROCESSING FOR DIFFERENT BUSINESS ENVIRONMENTS</SectionTitle>
+          <SectionTitle supporting="Document Processing Solutions for Industry-Specific Operations">AI Document Processing for Different Business Environments</SectionTitle>
           <p className="mt-12 max-w-3xl text-base leading-8 text-steel md:text-lg"><a className="content-link" href="/industries">Different industries</a> handle different types of documents, information and review procedures. Oglas AI develops document processing solutions around these operational differences, with capabilities and workflows defined according to each organization&apos;s requirements.</p>
           <div className="mt-12"><Cards items={industries} /></div>
           <p className="mt-10 max-w-3xl text-base leading-8 text-steel md:text-lg">The final capabilities depend on each organization&apos;s document types, operational requirements and agreed project scope.</p>
@@ -175,7 +175,7 @@ export function DocumentProcessingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="Improve the Way Your Business Handles Documents">WHAT AI DOCUMENT PROCESSING CAN IMPROVE</SectionTitle>
+          <SectionTitle supporting="Improve the Way Your Business Handles Documents">What AI Document Processing Can Improve</SectionTitle>
           <p className="mt-12 max-w-3xl text-base leading-8 text-steel md:text-lg">AI document processing can help organizations reduce repetitive document-related work and create more organized processes for handling incoming information.</p>
           <div className="mt-12 max-w-3xl space-y-10">
             {improvements.map(([title, description]) => (
@@ -191,7 +191,7 @@ export function DocumentProcessingPage() {
 
       <section className="bg-bloom py-20 md:py-24">
         <div className="mx-auto w-full max-w-[1160px] px-4">
-          <SectionTitle supporting="A Structured Approach to AI Document Processing Development">FROM DOCUMENT CHALLENGES TO AN INTELLIGENT PROCESSING SOLUTION</SectionTitle>
+          <SectionTitle supporting="A Structured Approach to AI Document Processing Development">From Document Challenges to an Intelligent Processing Solution</SectionTitle>
           <p className="mt-12 max-w-3xl text-base leading-8 text-steel md:text-lg">Developing an effective document processing solution begins with understanding how your business handles documents today. Oglas AI follows a requirements-led development approach to define the processing capabilities, workflows and technical implementation.</p>
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {developmentSteps.map(([title, description], index) => (
@@ -207,7 +207,7 @@ export function DocumentProcessingPage() {
 
       <section className="bg-white py-20 md:py-24">
         <div className="mx-auto w-full max-w-[960px] px-4">
-          <SectionTitle supporting="Frequently Asked Questions">AI DOCUMENT PROCESSING FAQs</SectionTitle>
+          <SectionTitle supporting="Frequently Asked Questions">AI Document Processing FAQs</SectionTitle>
           <div className="mt-10 divide-y divide-black/10 rounded-xl border border-black/10 bg-white">
             {faqs.map((faq) => (
               <details className="group p-6" key={faq.question}>

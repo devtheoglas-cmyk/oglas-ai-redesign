@@ -107,9 +107,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Oglas AI provides AI dashboard services in Dubai and the UAE, connecting business data with AI-powered insights, forecasting, alerts, and decision support.",
   },
   "ai-powered-document-processing-in-dubai-uae": {
-    title: "AI Document Processing in Dubai & UAE | Oglas AI",
+    title: "AI Document Processing in UAE & Dubai | Oglas AI",
     description:
-      "Custom AI document processing solutions in Dubai and the UAE. Extract, classify and validate business documents with human review where needed.",
+      "Oglas AI delivers AI document processing in the UAE and Dubai, with intelligent extraction, classification, validation and document workflows with human review.",
   },
   "ai-chatbot-development-in-dubai-uae": {
     title: "AI Chatbot Development in Dubai | Oglas AI",
