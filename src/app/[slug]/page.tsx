@@ -99,7 +99,7 @@ const workflowFaqs = [
   {
     question: "Does Oglas AI provide workflow automation services in Dubai and the UAE?",
     answer:
-      "Yes, Oglas AI provides customized workflow automation services for businesses in Dubai and across the UAE. We design and implement workflows for approvals, document routing, task assignments, notifications and business process automation based on your existing systems and operational requirements.",
+      "Yes, Oglas AI provides workflow automation services for businesses in Dubai and across the UAE. We design and implement customized workflows for approvals, document routing, task assignments, notifications and business process automation based on existing systems and operational requirements.",
   },
 ];
 
@@ -107,7 +107,7 @@ const workflowCapabilities = [
   {
     title: "Approval Workflows",
     description:
-      "Use approval workflow software built around your business rules to automate request routing, multi-level approvals, reminders, document handling and status updates. Oglas AI develops custom approval workflow automation solutions for businesses in Dubai and across the UAE, helping teams manage approval processes and keep requests moving efficiently.",
+      "Use approval workflow software designed for UAE businesses to automate request routing, multi-level approvals, reminders, document handling and status updates. Oglas AI develops custom approval workflow solutions for businesses in Dubai and across the UAE, helping teams manage approvals according to their internal processes and business rules.",
   },
   {
     title: "Document Routing",
@@ -127,7 +127,7 @@ const workflowCapabilities = [
   {
     title: "Repetitive Process Automation",
     description:
-      "Automate recurring business processes that depend on manual data entry, follow-ups, status updates, or movement between multiple systems.",
+      "Automate recurring business processes that depend on manual data entry, follow-ups, status updates or movement between multiple systems. Business process automation software can help businesses in Dubai and across the UAE coordinate these activities through defined workflows and automation rules.",
   },
 ];
 
@@ -2747,10 +2747,11 @@ function WorkflowAutomationPage() {
             <SplitTitle>{"Workflow Automation Services in Dubai & UAE"}</SplitTitle>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-              Oglas AI provides workflow automation services in Dubai and across
-              the UAE, helping businesses automate approvals, document routing,
-              notifications, task assignments and repetitive processes with
-              workflows tailored to their operations.
+              Oglas AI provides workflow automation services for businesses across
+              the UAE, including Dubai. We automate approvals, document routing,
+              notifications, task assignments and repetitive business processes
+              through customized workflows designed around your existing systems,
+              teams and business rules.
             </p>
             <TalkToOglas
               className="btn btn-light mt-8"
@@ -2801,11 +2802,11 @@ function WorkflowAutomationPage() {
             <SplitTitle>{"Automate the Work That Slows Your Business Down"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
-            Our workflow automation services help businesses reduce manual work,
-            connect business processes and keep tasks moving across teams. Oglas AI
-            automates approval workflows, document routing, notifications, task
-            assignments and repetitive business processes based on your existing
-            systems and business rules.
+            Our workflow automation services help businesses in Dubai and across
+            the UAE reduce manual work, connect business processes and keep tasks
+            moving across teams. Oglas AI automates approval workflows, document
+            routing, notifications, task assignments and repetitive operations
+            based on existing systems and business rules.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-5">
@@ -2836,10 +2837,10 @@ function WorkflowAutomationPage() {
             <SplitTitle>{"Workflow Automation Across Your Business"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            Business workflow automation can connect processes across HR, finance,
-            operations, sales, marketing, and management. Oglas AI builds workflows
-            around your existing systems, business rules, approvals, and team
-            responsibilities.
+            Business process automation software in Dubai and across the UAE can
+            connect processes across HR, finance, operations, sales, marketing and
+            management. Oglas AI develops customized workflows around existing
+            systems, business rules, approvals and team responsibilities.
           </p>
 
           <div className="mt-12 grid gap-5 lg:grid-cols-5">
@@ -2903,9 +2904,10 @@ function WorkflowAutomationPage() {
             <SplitTitle>{"How Oglas AI Builds Workflow Automation"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            Every business has different processes, systems, and rules. Our workflow
-            automation services start by understanding how your business operates,
-            then designing and integrating workflows around those requirements.
+            Every business has different processes, systems and rules. Our workflow
+            automation services in the UAE start by understanding how your business
+            operates, then designing and integrating workflows around those
+            requirements.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
@@ -2943,18 +2945,18 @@ function WorkflowAutomationPage() {
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
             Generic automation tools can work well for straightforward processes. But
-            when workflows involve multiple teams, approval rules, existing business
-            systems, or exceptions, off-the-shelf automation software may not fit the
-            way your business actually works. As a workflow automation company, Oglas
-            AI designs custom workflows around your existing processes, systems,
-            approval structures, and business rules.
+            when workflows involve multiple teams, complex approval rules, existing
+            business systems or exceptions, standard automation software may not fit
+            the way your business operates. As a workflow automation company serving
+            Dubai and the wider UAE, Oglas AI designs custom workflows around your
+            existing processes, systems, approval structures and business rules.
           </p>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            AI workflow automation can further enhance these workflows by helping
-            businesses process documents, extract data, classify information, and
+            AI workflow automation in Dubai can further enhance business processes by
+            helping teams process documents, extract data, classify information and
             support decision-making. Oglas AI combines AI-powered workflow automation
-            with business rules and existing systems where intelligent processing adds
-            value.
+            with business rules and existing systems where intelligent processing
+            adds value.
           </p>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
             For broader business applications, ERP and CRM systems, portals and integrations, explore our{" "}
@@ -2992,8 +2994,9 @@ function WorkflowAutomationPage() {
           </div>
 
           <p className="mt-10 text-base font-semibold text-onyx">
-            For businesses seeking workflow automation in Dubai, Oglas AI designs
-            solutions around existing processes, systems, and business requirements.
+            For businesses seeking workflow automation services in Dubai and across
+            the UAE, Oglas AI designs customized solutions around existing processes,
+            systems and operational requirements.
           </p>
         </div>
       </section>

@@ -82,10 +82,10 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Custom computer vision solutions in Dubai, UAE: object detection, safety monitoring, visual inspection and camera analytics. Book a free consultation.",
   },
   "workflow-automation-in-dubai-uae": {
-  title: "Workflow Automation Services Dubai | Oglas AI",
-  description:
-    "Explore workflow automation services in Dubai and the UAE. Oglas AI automates approvals, document routing, notifications, task assignments and repetitive business processes.",
-},
+    title: "Workflow Automation Services in UAE & Dubai | Oglas AI",
+    description:
+      "Oglas AI provides workflow automation services in the UAE and Dubai, connecting approvals, document routing, notifications and business process automation.",
+  },
   "marketing-automation-agency-in-dubai-uae": {
     title: "Marketing Automation Agency in Dubai | Oglas AI",
     description:
