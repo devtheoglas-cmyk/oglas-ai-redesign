@@ -94,7 +94,7 @@ export const serviceSeo: Record<string, SeoEntry> = {
   "employee-self-service-in-dubai-uae": {
     title: "Employee Self Service Software in UAE | Oglas AI",
     description:
-      "Employee Self Service Software in Dubai and the UAE. Manage employee profiles, document expiry alerts, requests and approval workflows.",
+      "Oglas AI provides employee self-service software and HR portal services in the UAE, helping businesses manage employee records, documents, leave requests and approvals.",
   },
   "industrial-iot-companies-in-dubai-uae": {
     title: "IoT Solutions in Dubai & the UAE | Oglas AI",
