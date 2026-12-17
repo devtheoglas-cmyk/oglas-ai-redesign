@@ -11,8 +11,8 @@ const sections = [
     "supporting": "Make Business Knowledge Easier to Access",
     "intro": [
       "Businesses regularly handle questions about company policies, products, services and internal procedures. When information is scattered across documents and systems, finding accurate answers can take time and increase the workload on support teams.",
-      "Through intelligent AI chatbot development, businesses can make approved information easier to access. AI assistants can retrieve relevant details from configured knowledge sources, respond to routine enquiries and direct requests requiring further assistance to the appropriate team.",
-    "Oglas AI develops custom AI chatbot solutions for businesses in Dubai and across the UAE, helping organizations improve access to approved information and manage repetitive enquiries through structured conversational experiences."
+      "Through intelligent AI chatbot development, businesses can make approved information easier to access. These conversational AI assistants retrieve relevant details from configured knowledge sources, respond to routine enquiries and direct requests requiring further assistance to the appropriate team.",
+    "Oglas AI develops AI chatbot solutions for businesses in Dubai and across the UAE, helping organizations improve access to approved information and manage repetitive enquiries through structured conversational experiences."
     ],
     "items": [
       {
@@ -24,7 +24,7 @@ const sections = [
       {
         "title": "Customer Support Chatbots",
         "paragraphs": [
-          "Respond to recurring customer enquiries with relevant product, service and support information."
+          "Provide customers with relevant product, service and support information through AI-powered conversations. For businesses considering AI customer support development in Dubai, these chatbots can also direct enquiries requiring human assistance to the appropriate team."
         ]
       },
       {
@@ -45,7 +45,7 @@ const sections = [
     "title": "AI CHATBOT DEVELOPMENT CAPABILITIES",
     "supporting": "Built for Relevant Answers and Controlled Responses",
     "intro": [
-      "Effective AI chatbot development involves more than creating conversational responses. It requires relevant knowledge retrieval, contextual understanding and response controls that reflect your business requirements."
+      "Effective AI chatbot development involves more than generating conversational responses. It requires relevant knowledge retrieval, contextual understanding and response controls that reflect your business requirements."
     ],
     "items": [
       {
@@ -57,7 +57,7 @@ const sections = [
       {
         "title": "Contextual Conversations",
         "paragraphs": [
-          "Understand user questions and use conversational context to provide responses relevant to the enquiry."
+          "Support conversational AI interactions that interpret user questions and use the conversation context to provide responses relevant to the enquiry."
         ]
       },
       {
@@ -78,7 +78,7 @@ const sections = [
     "title": "HOW AI CHATBOTS & KNOWLEDGE ASSISTANTS WORK",
     "supporting": "From User Questions to Relevant Business Answers",
     "intro": [
-      "Our AI chatbot development process brings together user questions, approved knowledge sources and configured business rules to deliver relevant responses."
+      "Our AI chatbot development process brings together user questions, approved knowledge sources and configured business rules to support relevant responses through conversational AI."
     ],
     "items": [
       {
@@ -111,7 +111,7 @@ const sections = [
     "title": "CUSTOM AI CHATBOT DEVELOPMENT IN DUBAI",
     "supporting": "Designed Around Your Business Requirements",
     "intro": [
-      "Every organization has different knowledge sources, users and communication requirements. Oglas AI provides custom AI chatbot development services in Dubai and across the UAE, building solutions around your business operations, approved information sources and user needs."
+      "Every organization has different knowledge sources, users and communication requirements. Oglas AI provides custom chatbot development for businesses in Dubai and across the UAE, building solutions around your business operations, approved information sources and user needs."
     ],
     "items": [
       {
@@ -147,7 +147,7 @@ const sections = [
       {
         "title": "What does AI chatbot development in Dubai involve?",
         "paragraphs": [
-          "AI chatbot development involves designing and building conversational solutions around a business's information, users and operational requirements. This can include knowledge retrieval, customer support, employee assistance and integration with relevant business systems."
+          "AI chatbot development in Dubai involves designing and building conversational solutions around a business's information, users and operational requirements. This can include custom chatbot development, knowledge retrieval, customer support, employee assistance and integration with relevant business systems."
         ]
       },
       {
@@ -221,7 +221,7 @@ export function ChatbotsKnowledgePage() {
       <PageHero
         eyebrow="AI ASSISTANCE"
         title="AI Chatbot Development & Knowledge Assistants in Dubai & UAE"
-        summary="Oglas AI is a chatbot development company in Dubai and across the UAE, building custom AI chatbots and knowledge assistants tailored to your business requirements. Our chatbot development services help employees and customers access company information, manage enquiries and receive relevant answers using approved business knowledge, defined policies and escalation workflows."
+        summary="Oglas AI is an AI chatbot development company in Dubai, building custom AI chatbots and knowledge assistants for businesses across the UAE. Our custom chatbot development services help employees and customers access company information, manage enquiries and receive relevant answers using approved business knowledge, defined policies and escalation workflows."
       >
         <TalkToOglas className="btn btn-light mt-8" defaultProjectType="AI Chatbots & Knowledge Assistants">
           Book a Free Consultation <ArrowRight className="h-4 w-4" />

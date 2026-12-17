@@ -112,9 +112,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Custom AI document processing solutions in Dubai and the UAE. Extract, classify and validate business documents with human review where needed.",
   },
   "ai-chatbot-development-in-dubai-uae": {
-    title: "AI Chatbot Development in Dubai & UAE | Oglas AI",
+    title: "AI Chatbot Development in Dubai | Oglas AI",
     description:
-      "Oglas AI provides AI chatbot development in Dubai and across the UAE, building custom chatbots and knowledge assistants for customer support, HR and internal business information.",
+      "Oglas AI is an AI chatbot development company in Dubai, creating custom assistants for customer support, HR and business knowledge across the UAE.",
   },
 };
 
