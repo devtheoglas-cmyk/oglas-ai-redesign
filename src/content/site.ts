@@ -91,12 +91,12 @@ export const services: Service[] = [
   },
   {
     slug: "erp-software-company-in-dubai-uae",
-    title: "ERP & Payroll Automation",
-    eyebrow: "Core operations",
+    title: "ERP Software Development",
+    eyebrow: "Connected business operations",
     summary:
-      "Custom ERP, payroll, attendance, approvals, and HR operations built around your company rules.",
+      "Customized ERP systems connecting finance, inventory, sales, HR, payroll and business operations.",
     description:
-      "We design ERP and payroll systems that match real business workflows instead of forcing teams into rigid templates. Oglas AI connects employee records, attendance, leave, approvals, payroll rules, finance views, and reporting into one controlled operating layer.",
+      "Oglas AI develops ERP software for businesses in Dubai, connecting departments through customized enterprise resource planning solutions designed around business workflows, operational requirements and existing applications.",
     icon: CircuitBoard,
     outcomes: [
       "Cleaner payroll cycles with fewer manual checks",

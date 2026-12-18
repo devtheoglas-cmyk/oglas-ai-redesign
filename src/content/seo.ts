@@ -72,9 +72,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Oglas AI provides custom software development services in Dubai, building business applications, ERP, CRM and custom enterprise software for businesses across the UAE.",
   },
   "erp-software-company-in-dubai-uae": {
-    title: "ERP Software Development Company in Dubai | Oglas AI",
+    title: "ERP Software for Business in Dubai | Oglas AI",
     description:
-      "Oglas AI is an ERP software development company in Dubai, building customized ERP and payroll solutions that connect HR, attendance, finance and reporting.",
+      "Oglas AI develops custom ERP software for businesses in Dubai, connecting finance, inventory, sales, HR, payroll and business operations.",
   },
   "payroll-software-development-in-dubai-uae": {
     title: "Custom Payroll Software Development in Dubai | Oglas AI",
