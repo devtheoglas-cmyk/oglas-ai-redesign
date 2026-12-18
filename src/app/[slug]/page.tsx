@@ -54,6 +54,7 @@ import { SplitTitle } from "@/components/split-title";
 import Image from "next/image";
 import { HeroBackdrop } from "@/components/page-hero";
 import { ErpPayrollPage } from "./erp-payroll";
+import { PayrollSoftwarePage } from "./payroll";
 import { TalkToOglas } from "@/components/talk-modal";
 import { MarketingAutomationPage } from "./marketing-automation";
 import { IndustrialIotPage } from "./industrial-iot";
@@ -3120,6 +3121,10 @@ export default async function ServiceDetailPage({
 
   if (slug === "erp-software-company-in-dubai-uae") {
     return <ErpPayrollPage />;
+  }
+
+  if (slug === "payroll-software-development-in-dubai-uae") {
+    return <PayrollSoftwarePage />;
   }
 
   if (slug === "marketing-automation-agency-in-dubai-uae") {

@@ -112,6 +112,28 @@ export const services: Service[] = [
     fit: "Best for manpower companies, multi-branch operators, manufacturing firms, and service companies with complex payroll rules.",
   },
   {
+    slug: "payroll-software-development-in-dubai-uae",
+    title: "Custom Payroll Software Development",
+    eyebrow: "Payroll workflows",
+    summary:
+      "Custom payroll software for salary calculations, attendance, overtime, WPS preparation and connected workforce workflows.",
+    description:
+      "Oglas AI develops payroll software around your salary structures, workforce requirements, payment preparation and existing business systems.",
+    icon: LineChart,
+    outcomes: [
+      "Connected employee, attendance and payroll information",
+      "Payroll calculations built around your salary rules",
+      "More structured payroll approvals and reporting",
+    ],
+    capabilities: [
+      "Salary calculations and deductions",
+      "Attendance and overtime",
+      "WPS and SIF preparation",
+      "Employee payslips and ESS",
+    ],
+    fit: "Best for businesses with specific salary rules, multiple employee categories, complex attendance inputs or payroll integration requirements.",
+  },
+  {
     slug: "computer-vision-solutions-in-dubai-uae",
     title: "Intelligent Computer Vision",
     eyebrow: "AI vision systems",

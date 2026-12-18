@@ -76,6 +76,11 @@ export const serviceSeo: Record<string, SeoEntry> = {
     description:
       "Oglas AI is an ERP software development company in Dubai, building customized ERP and payroll solutions that connect HR, attendance, finance and reporting.",
   },
+  "payroll-software-development-in-dubai-uae": {
+    title: "Custom Payroll Software Development in Dubai | Oglas AI",
+    description:
+      "Custom payroll software development in Dubai, UAE. Automate salary calculations, WPS/SIF files, gratuity, overtime and attendance-linked payroll.",
+  },
   "computer-vision-solutions-in-dubai-uae": {
     title: "Computer Vision Solutions in Dubai & UAE | Oglas AI",
     description:
