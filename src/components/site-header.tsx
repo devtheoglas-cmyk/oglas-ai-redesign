@@ -27,6 +27,7 @@ const industriesIntro = {
 const industryHref = (slug: string) => {
   if (slug === "manpower-staffing") return "/industries/manpower-staffing";
   if (slug === "manufacturing-industrial") return "/industries/manufacturing";
+  if (slug === "security-surveillance") return "/industries/security-surveillance";
   return `/industries#${slug}`;
 };
 

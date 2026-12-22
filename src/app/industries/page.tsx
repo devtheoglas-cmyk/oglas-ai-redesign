@@ -214,6 +214,12 @@ export default function IndustriesPage() {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 ) : null}
+                {industry.slug === "security-surveillance" ? (
+                  <Link href="/industries/security-surveillance" className="content-link mt-6 inline-flex items-center gap-2 font-semibold">
+                    Explore security &amp; surveillance software
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>

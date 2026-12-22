@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  AlarmSmoke,
   ArrowRight,
   BarChart3,
   Camera,
@@ -72,7 +71,7 @@ const solutions: readonly Solution[] = [
   {
     icon: ShieldCheck,
     number: "1",
-    title: "1. Security Operations Management Software",
+    title: "Security Operations Management Software",
     copy: "Oglas AI develops security operations management software that connects surveillance information with the workflows used by security teams.\n\nInstead of relying on disconnected applications, businesses can organise monitoring activities, incident reporting, task assignments and management information within a connected software environment.",
     detail:
       "The system can be configured around your locations, personnel responsibilities, reporting requirements, operational rules and existing technology.",
@@ -80,7 +79,7 @@ const solutions: readonly Solution[] = [
   {
     icon: Eye,
     number: "2",
-    title: "2. AI Video Surveillance Solutions UAE",
+    title: "AI Video Surveillance Solutions UAE",
     copy: "Use compatible camera feeds as a source of structured operational information through AI-based surveillance software and computer vision.\n\nTraditional surveillance systems provide video coverage, but identifying specific activities or visual conditions may still require considerable manual review.\n\nDepending on your monitoring requirements, AI video surveillance solutions can support:",
     bullets: [
       "Object and activity detection from supported video inputs.",
@@ -102,7 +101,7 @@ const solutions: readonly Solution[] = [
   {
     icon: ClipboardCheck,
     number: "3",
-    title: "3. Security Incident Management Software",
+    title: "Security Incident Management Software",
     copy: "Organise security incident reporting and follow-up through a structured digital workflow.\n\nCustom incident management software can support:",
     bullets: [
       "Centralised incident recording.",
@@ -120,7 +119,7 @@ const solutions: readonly Solution[] = [
   {
     icon: UsersRound,
     number: "4",
-    title: "4. Security Guard Management Software",
+    title: "Security Guard Management Software",
     copy: "Coordinate security personnel, shift schedules and daily operational activities through customised workforce management software.\n\nDepending on your business requirements, the system can include:",
     bullets: [
       "Security guard profiles and employee records.",
@@ -138,7 +137,7 @@ const solutions: readonly Solution[] = [
   {
     icon: Siren,
     number: "5",
-    title: "5. Automated Security Alerts and Escalation Workflows",
+    title: "Automated Security Alerts and Escalation Workflows",
     copy: "Make sure relevant security events reach the appropriate people through configured notification and escalation processes.\n\nWorkflows can connect detected events, incident reports and predefined operational conditions with follow-up actions.\n\nDepending on the implementation, automation can support event-triggered notifications, incident assignments, priority-based escalation, email and SMS alerts through supported services, reminders and management notifications.",
     detail:
       "These processes help reduce repetitive manual communication and support consistent incident follow-up.",
@@ -147,7 +146,7 @@ const solutions: readonly Solution[] = [
   {
     icon: LayoutDashboard,
     number: "6",
-    title: "6. Centralised Security Monitoring Dashboards",
+    title: "Centralised Security Monitoring Dashboards",
     copy: "Bring operational information from connected security applications into a centralised reporting environment.\n\nCustom dashboards can include:",
     bullets: [
       "Security incident summaries.",
@@ -327,30 +326,30 @@ type RelatedItem = {
   cta: string;
 };
 
-const relatedServices: readonly RelatedItem[] = [
+const relatedServices = [
   {
     href: "/computer-vision-solutions-in-dubai-uae",
     title: "Intelligent Computer Vision",
     copy: "Explore Intelligent Computer Vision for camera-based visual analysis, object and activity detection, safety monitoring and operational visibility.",
-    cta: "Explore the service",
+    anchor: "Intelligent Computer Vision",
   },
   {
     href: "/workflow-automation-in-dubai-uae",
     title: "Workflow Automation",
     copy: "Understand how Workflow Automation Services connect automated notifications, approvals, task assignments and escalation workflows.",
-    cta: "Explore the service",
+    anchor: "Workflow Automation Services",
   },
   {
     href: "/ai-powered-dashboards-in-dubai-uae",
-    title: "AI Dashboards & Decision Intelligence",
+    title: "AI Dashboards and Decision Intelligence",
     copy: "Explore AI Dashboards & Decision Intelligence to organise information from connected systems into useful management dashboards and reports.",
-    cta: "Explore the service",
+    anchor: "AI Dashboards & Decision Intelligence",
   },
   {
     href: "/industrial-iot-companies-in-dubai-uae",
     title: "Industrial IoT Integration",
     copy: "Learn how Industrial IoT Integration Services connect compatible devices, sensors, alarms and intercoms with monitoring applications and automated alerts.",
-    cta: "Explore the service",
+    anchor: "Industrial IoT Integration Services",
   },
 ] as const;
 
@@ -534,6 +533,7 @@ export default function SecuritySurveillancePage() {
                     <ServiceLink href={solution.link[0]}>
                       {solution.link[1]}
                     </ServiceLink>
+                    {solution.link[0] === "/computer-vision-solutions-in-dubai-uae" || solution.link[0] === "/ai-powered-dashboards-in-dubai-uae" ? " services" : ""}
                     .
                   </p>
                 ) : null}
@@ -688,10 +688,10 @@ export default function SecuritySurveillancePage() {
                 key={number}
                 className="rounded-2xl border border-brand/10 bg-white p-7"
               >
-                <span className="text-xs font-semibold tracking-[0.16em] text-emerald">
+                <h3 className="text-xs font-semibold tracking-[0.16em] text-emerald">
                   {number}
-                </span>
-                <h3 className="mt-5 text-lg font-semibold text-onyx">{subtitle}</h3>
+                </h3>
+                <p className="mt-5 text-lg font-semibold text-onyx">{subtitle}</p>
                 <p className="mt-3 text-base leading-7 text-steel">{copy}</p>
               </article>
             ))}
@@ -710,7 +710,7 @@ export default function SecuritySurveillancePage() {
                 className="group rounded-2xl border border-brand/10 bg-pearl p-6 open:bg-white"
               >
                 <summary className="flex cursor-pointer items-start justify-between gap-6 text-lg font-semibold text-onyx">
-                  {question}
+                  <h3>{question}</h3>
                   <span
                     aria-hidden="true"
                     className="mt-1 h-5 w-5 shrink-0 text-emerald transition-transform group-open:rotate-45"
@@ -742,9 +742,10 @@ export default function SecuritySurveillancePage() {
                 <h3 className="mt-5 text-xl font-semibold text-onyx">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-base leading-8 text-steel">{item.copy}</p>
-                <p className="mt-5">
-                  <ServiceLink href={item.href}>{item.cta}</ServiceLink>
+                <p className="mt-3 text-base leading-8 text-steel">
+                  {item.copy.slice(0, item.copy.indexOf(item.anchor))}
+                  <ServiceLink href={item.href}>{item.anchor}</ServiceLink>
+                  {item.copy.slice(item.copy.indexOf(item.anchor) + item.anchor.length)}
                 </p>
               </article>
             ))}
@@ -760,9 +761,9 @@ export default function SecuritySurveillancePage() {
                 className="rounded-2xl border border-brand/10 bg-white p-6"
               >
                 <BarChart3 className="h-6 w-6 text-emerald" />
-                <h4 className="mt-5 text-lg font-semibold text-onyx">
+                <h3 className="mt-5 text-lg font-semibold text-onyx">
                   {item.title}
-                </h4>
+                </h3>
                 <p className="mt-3 text-base leading-7 text-steel">{item.copy}</p>
                 <p className="mt-5">
                   <ServiceLink href={item.href}>{item.cta}</ServiceLink>
@@ -791,14 +792,6 @@ export default function SecuritySurveillancePage() {
               automation, and define custom security solutions for their
               operations in Dubai and across the UAE.
             </p>
-            <div className="mt-8 flex items-start gap-3 text-sm leading-7 text-white/60">
-              <AlarmSmoke className="mt-1 h-4 w-4 shrink-0 text-cyan" aria-hidden="true" />
-              <span>
-                AI-generated detections support human review. Security
-                professionals remain responsible for alert assessment and
-                action.
-              </span>
-            </div>
             <div className="mt-10">
               <TalkToOglas
                 className="btn btn-light max-w-full whitespace-normal"
