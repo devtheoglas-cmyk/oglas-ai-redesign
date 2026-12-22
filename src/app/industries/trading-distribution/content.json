@@ -1,0 +1,874 @@
+{
+  "title": "Custom Trading & Distribution Software for UAE Businesses",
+  "hero": [
+    {
+      "type": "paragraph",
+      "text": "Trading and distribution businesses manage multiple activities every day, from handling customer orders and coordinating suppliers to maintaining inventory, managing warehouses and delivering products. When these processes operate through disconnected systems and manual communication, coordinating business operations becomes difficult."
+    },
+    {
+      "type": "paragraph",
+      "text": "Oglas AI develops custom trading and distribution software for businesses in Dubai and across the UAE. We build connected business applications that bring sales orders, inventory, procurement, supplier coordination, warehouse operations and delivery management into structured workflows."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you operate a wholesale trading company, import and export business, B2B distribution network or multi-warehouse operation, our software is designed around your business processes, operational requirements and existing systems."
+    },
+    {
+      "type": "cta",
+      "text": "Discuss Your Trading Software Requirements"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Operational Challenges in Trading & Distribution Businesses",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Trading and distribution companies depend on accurate information moving between sales, procurement, inventory, warehouse, logistics and finance teams. Disconnected applications and manual processes can create delays, information gaps and unnecessary administrative work."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Disconnected Sales Orders and Inventory Information",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sales teams need accurate stock information before confirming customer orders. When sales and inventory records are maintained separately, employees may need to verify product availability manually, resulting in delays and incorrect order confirmations."
+            }
+          ]
+        },
+        {
+          "title": "Limited Stock Visibility Across Multiple Warehouses",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Businesses operating multiple warehouses need to monitor product availability, stock allocation and inventory movement across locations. Manually maintained records can make it difficult to understand where products are available and when replenishment is required."
+            }
+          ]
+        },
+        {
+          "title": "Manual Procurement and Supplier Coordination",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Procurement involves managing supplier information, quotations, purchase requests, approvals and incoming goods. When these activities depend on emails and spreadsheets, purchasing information and approval status can become difficult to track."
+            }
+          ]
+        },
+        {
+          "title": "Delayed Order Processing and Fulfilment",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Customer orders may pass through several stages, including confirmation, stock allocation, warehouse preparation, packing and dispatch. Without connected workflows, teams may struggle to identify pending orders and fulfilment delays."
+            }
+          ]
+        },
+        {
+          "title": "Limited Visibility Into Deliveries and Financial Information",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Businesses need accurate delivery records, customer receivables, supplier obligations and sales information. When these records are spread across different applications, management may have difficulty monitoring order fulfilment and understanding overall business performance."
+            }
+          ]
+        },
+        {
+          "title": "Repetitive Approvals and Document Management",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Purchase orders, supplier invoices, quotations and delivery documents often require internal review. Managing these activities through manual communication can slow down approvals and make document retrieval difficult."
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "Custom Software Solutions for Trading & Distribution Operations",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Oglas AI develops custom software solutions that connect the different functions of trading and distribution businesses. Each solution is designed around the company's operating structure, business rules, existing applications and information requirements."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Sales Order & Customer Management Software",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Manage customer information and sales activities through structured order management workflows."
+            },
+            {
+              "type": "paragraph",
+              "text": "Custom order management software can connect customer enquiries, quotations, confirmed orders, stock allocation and order fulfilment."
+            },
+            {
+              "type": "paragraph",
+              "text": "Depending on your requirements, functionality can include:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Centralised customer records and order histories.",
+                "Sales enquiries and quotation management.",
+                "Sales order creation and status tracking.",
+                "Customer-specific pricing and product requirements.",
+                "Order confirmation and internal notifications.",
+                "Outstanding order visibility."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For example, when a customer confirms a quotation, the system can create or update the corresponding sales order and make the information available to inventory and fulfillment teams."
+            }
+          ]
+        },
+        {
+          "title": "Inventory & Multi-Warehouse Management Software",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Maintain organised inventory records and improve visibility into stock availability across different warehouses and business locations."
+            },
+            {
+              "type": "paragraph",
+              "text": "Inventory management software for UAE trading companies can support:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Centralised inventory records.",
+                "Warehouse-wise stock visibility.",
+                "Stock movement and transfer tracking.",
+                "Available, reserved and incoming stock information.",
+                "Stock adjustment records.",
+                "Configurable minimum stock levels and low-stock notifications.",
+                "Product category and item management.",
+                "Inventory summaries and stock reports."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The system can also accommodate relevant product attributes, such as item codes, units of measurement, batches or serial numbers, depending on operational requirements."
+            }
+          ]
+        },
+        {
+          "title": "Procurement & Supplier Management Software",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Organise purchasing activities and supplier-related information through connected procurement workflows."
+            },
+            {
+              "type": "paragraph",
+              "text": "Custom supplier management software can support:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Centralised supplier information.",
+                "Supplier contact and commercial records.",
+                "Purchase requisition management.",
+                "Purchase order creation and tracking.",
+                "Supplier quotation records.",
+                "Multi-level purchase approvals.",
+                "Incoming goods and purchase documentation.",
+                "Supplier-related reporting."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "When a stock shortage or purchasing requirement is identified, the system can initiate a purchase request and route it to the appropriate employees for review and approval."
+            }
+          ]
+        },
+        {
+          "title": "Warehouse & Stock Movement Management",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Warehouse operations involve receiving goods, organising stock, preparing customer orders and maintaining accurate movement records."
+            },
+            {
+              "type": "paragraph",
+              "text": "Warehouse management software for UAE businesses can organise:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Goods receiving and inward records.",
+                "Stock allocation and movement tracking.",
+                "Warehouse-level inventory updates.",
+                "Order picking and packing workflows.",
+                "Dispatch preparation.",
+                "Stock transfer documentation.",
+                "Returns and damaged goods records.",
+                "Warehouse activity reporting."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "When purchased goods arrive, warehouse personnel can record received quantities and update the relevant inventory information. Stock allocation can also be reflected in the system according to configured business rules."
+            }
+          ]
+        },
+        {
+          "title": "Delivery & Order Fulfilment Tracking",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Improve visibility into the movement of customer orders from warehouse dispatch to delivery completion."
+            },
+            {
+              "type": "paragraph",
+              "text": "Custom delivery management functionality can include:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Delivery scheduling and assignments.",
+                "Dispatch records.",
+                "Delivery status tracking.",
+                "Order-wise delivery information.",
+                "Delivery confirmation records.",
+                "Delayed or incomplete delivery notifications.",
+                "Internal follow-ups and exception handling.",
+                "Delivery performance reporting."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "When an order is dispatched, its status can be updated and made available to relevant sales and customer service teams. Where supported applications are available, delivery information can also be exchanged through suitable integrations."
+            }
+          ]
+        },
+        {
+          "title": "Business Approval & Document Automation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Organise internal approvals, notifications and document-related activities through structured workflow automation."
+            },
+            {
+              "type": "paragraph",
+              "text": "Custom workflow automation can support:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Purchase order approvals.",
+                "Sales quotation and discount approvals.",
+                "Stock adjustment approvals.",
+                "Supplier invoice review workflows.",
+                "Document classification and routing.",
+                "Automated notifications and reminders.",
+                "Task assignments and approval escalation."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "For businesses handling large volumes of supplier invoices and purchase documents, AI document processing can also help extract and organise relevant information, with validation and human review where necessary."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore our AI Document Processing Solutions.",
+              "link": {
+                "text": "AI Document Processing Solutions",
+                "href": "/ai-powered-document-processing-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Financial Reporting & Management Dashboards",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Give management teams a more organised view of trading activities by connecting relevant business information through reporting systems and dashboards."
+            },
+            {
+              "type": "paragraph",
+              "text": "Depending on available data and agreed requirements, reporting functionality can include:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Sales and purchase summaries.",
+                "Customer order performance.",
+                "Inventory valuation and stock movement information.",
+                "Slow-moving stock and inventory ageing reports.",
+                "Supplier and purchasing summaries.",
+                "Customer receivables and outstanding invoices.",
+                "Supplier payment visibility.",
+                "Delivery and fulfilment reports.",
+                "Business performance dashboards."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Oglas AI develops customised AI Dashboards & Decision Intelligence Solutions around business KPIs, available data and management reporting requirements.",
+              "link": {
+                "text": "AI Dashboards & Decision Intelligence Solutions",
+                "href": "/ai-powered-dashboards-in-dubai-uae"
+              }
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "Connect Trading Operations Through One Integrated Workflow",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Managing sales, inventory, procurement and deliveries through separate applications can create information gaps between departments."
+        },
+        {
+          "type": "paragraph",
+          "text": "A connected software environment helps information move between business processes and allows teams to coordinate activities through structured workflows."
+        },
+        {
+          "type": "paragraph",
+          "text": "An illustrative trading and distribution workflow can follow these stages:"
+        }
+      ],
+      "groups": [
+        {
+          "title": "01. Customer Enquiry & Quotation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The sales team records customer requirements, prepares quotations and manages enquiries until an order is confirmed."
+            }
+          ]
+        },
+        {
+          "title": "02. Sales Order Confirmation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The confirmed order is recorded and made available to inventory and fulfilment teams."
+            }
+          ]
+        },
+        {
+          "title": "03. Inventory Availability Verification",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The system checks available stock against the customer order, taking configured stock allocation and reservation rules into account."
+            }
+          ]
+        },
+        {
+          "title": "04. Procurement Initiation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "If products are unavailable, a purchase request can be initiated and routed through the appropriate approval workflow."
+            }
+          ]
+        },
+        {
+          "title": "05. Goods Receiving & Stock Updates",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "When purchased goods arrive, warehouse personnel record the quantities and update inventory information."
+            }
+          ]
+        },
+        {
+          "title": "06. Order Preparation & Dispatch",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Products are allocated, picked, packed and prepared for dispatch."
+            }
+          ]
+        },
+        {
+          "title": "07. Delivery Tracking & Confirmation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Delivery information and status updates are recorded so relevant employees can monitor fulfilment."
+            }
+          ]
+        },
+        {
+          "title": "08. Financial Records & Management Reporting",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Relevant sales, purchasing, invoice and delivery information can be connected with financial systems and management dashboards."
+            }
+          ]
+        }
+      ],
+      "closing": [
+        {
+          "type": "paragraph",
+          "text": "The actual workflow can be configured according to the company's operational structure and existing applications."
+        }
+      ],
+      "subheading": "From Customer Order to Delivery and Financial Reporting"
+    },
+    {
+      "title": "Software for Different Trading Business Models & Requirements",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Different trading businesses have different operational requirements. A wholesale company managing bulk orders may have different workflows from an importer coordinating international suppliers or a distributor managing multiple warehouse locations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oglas AI develops software around these operational differences."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Wholesale Trading Companies",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Wholesale businesses often manage bulk customer orders, different pricing structures, supplier relationships and large inventory volumes. Custom software can organise customer accounts, quotations, sales orders, stock availability and order fulfilment."
+            }
+          ]
+        },
+        {
+          "title": "Import & Export Businesses",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Import and export businesses coordinate suppliers, product information, purchasing, shipment-related documents and financial transactions. Custom applications can organise supplier records, purchase orders, shipment documents and goods receiving."
+            }
+          ]
+        },
+        {
+          "title": "Distribution & B2B Supply Companies",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Distribution businesses need to coordinate customer orders, stock allocation, warehouse activities and delivery schedules. Distribution management software can support order processing, inventory management, dispatch records, delivery updates and customer-related reporting."
+            }
+          ]
+        },
+        {
+          "title": "Multi-Warehouse Trading Businesses",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Businesses operating multiple warehouses need consistent visibility into stock availability and movement between locations. A customised system can organise warehouse records, stock transfers, inventory allocation and location-based reporting."
+            }
+          ]
+        },
+        {
+          "title": "Customise Your Software Around Business Requirements",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A software solution should reflect your company's product categories, pricing arrangements, supplier relationships, approval procedures and inventory management requirements."
+            },
+            {
+              "type": "paragraph",
+              "text": "Oglas AI can customise:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Product categories, item codes and pricing structures.",
+                "Multiple warehouses and business locations.",
+                "Role-based access and approval responsibilities.",
+                "Configurable purchasing and order-processing rules.",
+                "Notifications and department-specific workflows."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore our Custom Software Development Services in Dubai to understand how tailored applications can support your business operations.",
+              "link": {
+                "text": "Custom Software Development Services in Dubai",
+                "href": "/custom-software-development-services-in-dubai-uae"
+              }
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "Integrate Your Trading Software With Existing Business Systems",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Trading companies often depend on several applications to manage accounting, sales, customer information, inventory, procurement and other operations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on technical compatibility, custom software can work alongside existing applications and connect information between them."
+        }
+      ],
+      "groups": [
+        {
+          "title": "ERP, Accounting & Finance System Integration",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Connect relevant sales, purchasing, inventory and financial information with existing ERP and accounting applications. This can help reduce repeated data entry and improve information flow between operational and finance teams."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore our ERP Software Development Services.",
+              "link": {
+                "text": "ERP Software Development Services",
+                "href": "/erp-software-company-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "CRM & Customer Management Integration",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Connect customer records, sales enquiries, quotations and order-related information with supported CRM applications, helping sales teams coordinate with fulfilment and operations teams."
+            }
+          ]
+        },
+        {
+          "title": "Warehouse, Inventory & Order System Integration",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Where compatible interfaces are available, inventory and order management applications can exchange relevant product, stock and fulfilment information."
+            }
+          ]
+        },
+        {
+          "title": "Third-Party Applications, APIs & Data Sources",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Connect relevant business applications, databases and external services through available APIs or other supported integration methods."
+            },
+            {
+              "type": "paragraph",
+              "text": "Oglas AI assesses technical requirements, data exchange methods, security considerations and integration feasibility before development."
+            }
+          ]
+        },
+        {
+          "title": "UAE E-Invoicing and Financial Workflow Considerations",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Trading and distribution businesses operating in the UAE should consider applicable invoice data and electronic invoicing requirements when planning business software."
+            },
+            {
+              "type": "paragraph",
+              "text": "The UAE Electronic Invoicing System uses structured electronic invoice data for electronic issuance, transmission and exchange. Businesses within its scope must follow the applicable technical and implementation requirements."
+            },
+            {
+              "type": "paragraph",
+              "text": "A software architecture should consider how invoice information is prepared, validated and exchanged through the selected Accredited Service Provider (ASP)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Oglas AI can assess existing business applications and relevant integration requirements as part of a software project. Implementation depends on the selected provider's supported interfaces, available system capabilities and agreed technical scope."
+            },
+            {
+              "type": "paragraph",
+              "text": "For official information, refer to the UAE Ministry of Finance Electronic Invoicing Guidelines.",
+              "link": {
+                "text": "UAE Ministry of Finance Electronic Invoicing Guidelines",
+                "href": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "text": "You can also read our guide on UAE E-Invoicing Requirements and System Readiness.",
+              "link": {
+                "text": "UAE E-Invoicing Requirements and System Readiness",
+                "href": "/insights/uae-e-invoicing-readiness-2027"
+              }
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "How Oglas AI Develops Custom Trading & Distribution Software",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Building effective business software starts with understanding how the organisation operates. Oglas AI follows a structured development approach to identify requirements, design suitable solutions and implement software around business workflows."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Understand Your Business Operations",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "We begin by understanding your trading activities, business structure, departments, existing applications and operational challenges."
+            }
+          ]
+        },
+        {
+          "title": "Map Your Trading and Distribution Workflows",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "We document how customer orders, inventory, procurement, warehouse activities, deliveries and financial information move across the organisation."
+            }
+          ]
+        },
+        {
+          "title": "Design the Software and Integrations",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "We define the required functionality, user roles, application structure, information flows and integration approach."
+            }
+          ]
+        },
+        {
+          "title": "Develop and Validate the Solution",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Development progresses according to the agreed scope. Relevant features, approval rules, data flows and integrations are validated against business requirements."
+            }
+          ]
+        },
+        {
+          "title": "Deploy and Improve Your System",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Once validated, the solution is prepared for deployment. It can be refined over time as the organisation expands or identifies additional operational requirements."
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "intro": [],
+      "groups": [
+        {
+          "title": "What software does a trading and distribution company need?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Trading and distribution companies may require sales order management, inventory management, procurement, warehouse management, supplier coordination, delivery tracking and financial reporting software. The required functionality depends on the company's size, business model and operational structure."
+            }
+          ]
+        },
+        {
+          "title": "Can custom software manage inventory across multiple warehouses?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Yes. Custom inventory management software can maintain warehouse-wise stock records, monitor stock movements, manage transfers and provide visibility into available and allocated inventory."
+            }
+          ]
+        },
+        {
+          "title": "Can trading software connect sales orders, procurement and inventory?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Yes. With appropriate system design, sales order information can connect with inventory availability and procurement requirements. When sufficient stock is unavailable, the system can initiate a purchase request through a configured workflow."
+            }
+          ]
+        },
+        {
+          "title": "Can custom trading software integrate with existing ERP and accounting systems?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Yes, where compatible integration methods are available. Custom software can connect with existing ERP, CRM, accounting and other business applications through APIs, supported connectors or other agreed data exchange methods."
+            }
+          ]
+        },
+        {
+          "title": "Can purchase orders and supplier approvals be automated?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Yes. Purchase workflows can support purchase requisitions, purchase order creation, approval routing, supplier notifications and status updates. Approval rules can be designed around the responsibilities and procedures followed by the business."
+            }
+          ]
+        },
+        {
+          "title": "Can trading software support UAE e-invoicing requirements?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A trading software solution can be designed to organise relevant invoice information and support integration with a selected Accredited Service Provider, subject to technical compatibility and the agreed implementation scope. Businesses must ensure that their complete e-invoicing arrangements meet applicable UAE requirements."
+            }
+          ]
+        },
+        {
+          "title": "How much does custom trading and distribution software cost in the UAE?",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "The cost depends on the required features, number of users, business workflows, integrations, data requirements and project complexity. Oglas AI evaluates these requirements before preparing a project scope and estimate."
+            }
+          ]
+        }
+      ],
+      "closing": []
+    },
+    {
+      "title": "Related Software Services & Insights",
+      "intro": [],
+      "groups": [
+        {
+          "title": "ERP Software Development",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Explore customised ERP systems that connect business operations, inventory, procurement, finance and management information."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore ERP Software Development",
+              "link": {
+                "text": "Explore ERP Software Development",
+                "href": "/erp-software-company-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Custom Software Development",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Understand how tailored business applications, integrations and workflow systems can be developed around your operational requirements."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore Custom Software Development",
+              "link": {
+                "text": "Explore Custom Software Development",
+                "href": "/custom-software-development-services-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Workflow Automation",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Learn how automated approvals, notifications, task assignments and document-routing workflows can improve coordination between departments."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore Workflow Automation",
+              "link": {
+                "text": "Explore Workflow Automation",
+                "href": "/workflow-automation-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "AI Document Processing",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Discover how document extraction, classification and validation can support business documentation and invoice-related workflows."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore AI Document Processing",
+              "link": {
+                "text": "Explore AI Document Processing",
+                "href": "/ai-powered-document-processing-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "AI Dashboards & Decision Intelligence",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Explore ways to connect operational and financial information into management dashboards, reports and business insights."
+            },
+            {
+              "type": "paragraph",
+              "text": "Explore AI Dashboards",
+              "link": {
+                "text": "Explore AI Dashboards",
+                "href": "/ai-powered-dashboards-in-dubai-uae"
+              }
+            }
+          ]
+        },
+        {
+          "title": "ERP Implementation Checklist for UAE Companies",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Understand important considerations when planning ERP implementation, system integration, data migration and business workflows."
+            },
+            {
+              "type": "paragraph",
+              "text": "Read the ERP Implementation Checklist",
+              "link": {
+                "text": "Read the ERP Implementation Checklist",
+                "href": "/insights/erp-implementation-checklist-for-uae-companies"
+              }
+            }
+          ]
+        }
+      ],
+      "closing": [],
+      "subheading": "Explore Connected Software, Automation and Business Intelligence Resources"
+    },
+    {
+      "title": "Build Software That Connects Your Trading Operations",
+      "intro": [
+        {
+          "type": "paragraph",
+          "text": "Managing customer orders, suppliers, inventory, warehouses and deliveries through disconnected applications can make everyday business operations difficult to coordinate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oglas AI develops custom trading and distribution software designed around how your business operates. From improving individual workflows to connecting multiple departments, we help UAE businesses plan and build software that supports their operational requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Whether you are looking to improve inventory visibility, organise procurement, streamline order fulfilment or connect existing business systems, our team can help assess the right software approach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Discuss Your Trading & Distribution Software Requirements with Oglas AI."
+        },
+        {
+          "type": "cta",
+          "text": "Book a Consultation"
+        }
+      ],
+      "groups": [],
+      "closing": []
+    }
+  ],
+  "seoTitle": "Trading & Distribution Software UAE | Oglas AI",
+  "description": "Connect orders, inventory, suppliers and deliveries with custom trading and distribution software built around your UAE business.",
+  "path": "/industries/trading-distribution"
+}

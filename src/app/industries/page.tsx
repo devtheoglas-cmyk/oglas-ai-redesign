@@ -220,6 +220,12 @@ export default function IndustriesPage() {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 ) : null}
+                {industry.slug === "trading-distribution" ? (
+                  <Link href="/industries/trading-distribution" className="content-link mt-6 inline-flex items-center gap-2 font-semibold">
+                    Explore trading &amp; distribution software
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>

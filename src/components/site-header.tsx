@@ -28,6 +28,7 @@ const industryHref = (slug: string) => {
   if (slug === "manpower-staffing") return "/industries/manpower-staffing";
   if (slug === "manufacturing-industrial") return "/industries/manufacturing";
   if (slug === "security-surveillance") return "/industries/security-surveillance";
+  if (slug === "trading-distribution") return "/industries/trading-distribution";
   return `/industries#${slug}`;
 };
 
