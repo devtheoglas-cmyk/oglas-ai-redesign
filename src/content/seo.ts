@@ -30,9 +30,9 @@ export const staticPageSeo: Record<string, SeoEntry> = {
       "Custom software for UAE manpower companies, including employee self-service, payroll automation, document tracking and HR approval workflows.",
   },
   "/industries/security-surveillance": {
-    title: "Security Management Software & AI Surveillance in UAE | Oglas AI",
+    title: "Security Management Software UAE | Oglas AI",
     description:
-      "Custom security management software and AI video surveillance for UAE businesses. Connect CCTV, incident workflows, guard operations and monitoring dashboards.",
+      "Explore security management software in the UAE with AI video surveillance, incident workflows, guard coordination, integrations and monitoring dashboards.",
   },
   "/industries/manufacturing": {
     title: "Manufacturing Software Solutions in UAE | Oglas AI",
