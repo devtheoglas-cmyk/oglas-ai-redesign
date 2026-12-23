@@ -112,9 +112,9 @@ export const serviceSeo: Record<string, SeoEntry> = {
       "Oglas AI delivers industrial IoT solutions in Dubai and across the UAE, connecting sensors, gateways and field devices with live monitoring, automated alerts and reporting.",
   },
   "ai-powered-dashboards-in-dubai-uae": {
-    title: "AI powered Dashboard Services Dubai | Oglas AI",
+    title: "AI Analytics & Dashboard Development Services in Dubai | Oglas AI",
     description:
-      "Oglas AI provides AI dashboard services in Dubai and the UAE, connecting business data with AI-powered insights, forecasting, alerts, and decision support.",
+      "Oglas AI delivers AI analytics, custom dashboards and business intelligence solutions in Dubai and across the UAE. Turn business data into actionable insights.",
   },
   "ai-powered-document-processing-in-dubai-uae": {
     title: "AI Document Processing in UAE & Dubai | Oglas AI",

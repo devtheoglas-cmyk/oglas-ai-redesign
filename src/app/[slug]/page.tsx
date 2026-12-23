@@ -253,59 +253,59 @@ const aiDashboardsFaqs = [
   {
     question: "What are AI dashboards?",
     answer:
-      "AI dashboards are business intelligence dashboards that combine business data with AI-assisted analysis to help teams understand performance and make better decisions. Unlike basic reporting dashboards that primarily display historical metrics, AI dashboards can identify patterns, highlight unusual changes, support forecasting and summarise important movements in business data. Oglas AI builds custom AI dashboards around the KPIs, systems and decisions that matter to each business.",
+      "AI dashboards are business intelligence dashboards that combine business data with AI-assisted analysis to help teams understand performance and make informed decisions. Unlike basic reporting dashboards that mainly display historical metrics, AI dashboards can identify patterns, highlight unusual changes, support predictive analytics and summarise important movements in business data. Oglas AI develops custom AI dashboards around the KPIs, systems and decisions that matter to each business.",
   },
   {
     question:
       "What is the difference between traditional dashboards and AI-powered dashboards?",
     answer:
-      "Traditional dashboards primarily show business metrics and historical performance. AI-powered dashboards can go further by analysing those metrics, identifying patterns and anomalies, supporting forecasts and providing written explanations of important changes. Traditional reporting generally requires users to monitor dashboards and interpret the information themselves. AI-powered dashboards can also surface important changes through alerts and, where supported, connect insights to follow-up workflows.",
+      "Traditional dashboards primarily display business metrics and historical performance. AI-powered dashboards go further by analysing data, identifying patterns and anomalies, supporting forecasting and explaining important changes. They can also deliver alerts and, where supported, connect insights to follow-up workflows.",
   },
   {
     question:
       "Can Oglas AI connect dashboards to our existing business systems?",
     answer:
-      "Yes. Oglas AI can connect dashboards to supported ERP, CRM, finance, HR, sales, production and operational systems. Depending on the environment, integrations can include platforms such as Odoo, SAP, Microsoft Dynamics, Zoho, Salesforce, HubSpot, QuickBooks, Tally, Shopify, Google Sheets and supported SQL databases or APIs. The exact integration approach depends on the systems, data structure, API or database access and project requirements.",
+      "Yes. Oglas AI can connect dashboards to supported ERP, CRM, finance, HR, sales, production and operational systems. Depending on the environment, integrations can include Odoo, SAP, Microsoft Dynamics 365, Zoho, Salesforce, HubSpot, QuickBooks, Tally, Shopify, Google Sheets and supported databases or APIs. ERP and CRM integration, Power BI dashboard integration and Excel reporting automation can be assessed according to your existing setup. The integration approach depends on data structure, system access and project requirements.",
   },
   {
     question: "How long does it take to build an AI dashboard?",
     answer:
-      "The timeline depends on the number of systems, KPIs, integrations, entities and level of intelligence required. A focused single-department dashboard may require less implementation time than a multi-system executive intelligence layer. Oglas AI begins with decision mapping and a data assessment because unclear KPIs and data issues can affect the delivery timeline.",
+      "The timeline depends on the number of systems, KPIs, integrations, entities and level of intelligence required. A focused single-department dashboard may take less time than a multi-system executive intelligence layer. Oglas AI begins with decision mapping and a data assessment because unclear KPIs and data issues can affect implementation.",
   },
   {
     question: "What does an AI dashboard project cost?",
     answer:
-      "AI dashboard projects are scoped around the systems, KPIs, integrations and requirements involved rather than sold as a single fixed package. Data readiness audits and single-department dashboards can be offered as fixed-scope engagements, while larger executive intelligence projects are priced according to their specific requirements. Oglas AI provides a fixed project quote after the initial consultation and assessment.",
+      "AI dashboard projects are scoped around the systems, KPIs, integrations and requirements involved rather than sold as a single fixed package. Data readiness audits and single-department dashboards can be offered as fixed-scope engagements, while larger executive intelligence projects are priced according to their requirements. Oglas AI provides a project quote after the initial consultation and assessment.",
   },
   {
     question: "What if our data is messy or incomplete?",
     answer:
-      "Messy or incomplete data is a common starting point and does not automatically prevent an AI dashboard project. Oglas AI can begin with a data readiness assessment to determine what data is usable, what needs cleaning, which KPIs can be measured reliably and what should be addressed before implementation. You receive a written assessment of the findings whether or not you proceed with the full dashboard build.",
+      "Messy or incomplete data is a common starting point and does not automatically prevent an AI dashboard project. Oglas AI can assess what data is usable, what needs cleaning, which KPIs can be measured reliably and what should be addressed before implementation. You receive a written assessment whether or not you proceed with the full dashboard build.",
   },
   {
     question: "Where does our data live, and who can see it?",
     answer:
-      "Data hosting and access depend on the project architecture and business requirements. Solutions can be designed around appropriate UAE-region cloud infrastructure or customer-controlled infrastructure where supported. Access can be managed through role-based permissions so users only see the entities, branches, departments or information they are authorised to access. Security, data protection, hosting and governance controls should be defined and verified as part of the implementation. Oglas AI does not sell or resell customer business data.",
+      "Data hosting and access depend on project architecture and business requirements. Solutions can be designed around appropriate UAE-region cloud infrastructure or customer-controlled infrastructure where supported. Role-based permissions can restrict access to authorised entities, branches, departments and information. Security, data protection, hosting and governance controls should be defined and verified as part of implementation. Oglas AI does not sell or resell customer business data.",
   },
   {
     question: "We already use Power BI or Excel — what changes?",
     answer:
-      "You do not necessarily need to replace Power BI or Excel. The change is usually not the tool itself; it is the intelligence layer underneath it: one agreed definition per KPI, live connections instead of manual exports, and AI analysis and alerting on top. If your existing reporting setup is sound, Oglas AI can build on it where appropriate rather than replacing technology that already works.",
+      "You do not necessarily need to replace Power BI or Excel. The improvement may come from the intelligence layer underneath your existing reporting: consistent KPI definitions, connected data instead of manual exports, and AI-assisted analysis and alerts. Where appropriate, Oglas AI can build on your existing reporting environment rather than replace technology that already works.",
   },
   {
     question: "Can AI dashboards provide forecasting and anomaly detection?",
     answer:
-      "Yes. AI dashboards can support forecasting, trend analysis and anomaly detection around the specific KPIs and business processes you monitor. Examples include demand forecasting, cashflow forecasting, capacity forecasting, margin anomaly detection, cost anomaly detection, and collections and ageing risk. These models can be built around your historical data and refined as more data becomes available and the system is validated over time.",
+      "Yes. AI dashboards can support forecasting, trend analysis and anomaly detection around specific KPIs and business processes. Applications include demand forecasting, sales forecasting, cash flow projections, capacity planning, margin and cost anomaly detection, and receivables and collections risk analysis. Predictive models can be developed around available historical data and refined as more data becomes available and the results are validated.",
   },
   {
     question: "Do you train our team, and what happens after handover?",
     answer:
-      "Yes. Rollout can include training, access setup and documentation so your team can use and manage the dashboards after implementation. The goal is for your organisation to own and understand the dashboards rather than depending on Oglas AI to interpret every report. Oglas AI can also provide ongoing support and development for businesses that want to extend their intelligence layer after the initial implementation.",
+      "Yes. Rollout can include team training, access configuration and documentation so your organisation can use and manage the dashboards after implementation. The goal is to help your team understand the information and manage reporting without depending on Oglas AI to interpret every result. Oglas AI can also provide ongoing support and development as your business requirements evolve.",
   },
   {
     question: "How do AI dashboards help businesses make better decisions?",
     answer:
-      "AI dashboards help businesses make better decisions by bringing important business data into one connected view, explaining what changed, highlighting what needs attention and putting the next action in front of the person responsible. Leaders can monitor KPIs, understand trends, identify emerging risks and act on important information in the same environment. Oglas AI designs this around the decisions, workflows and goals of each business rather than simply displaying a collection of charts.",
+      "AI dashboards bring business information into one connected view, explain performance changes, highlight risks and present relevant insights to the people responsible. Leaders can monitor KPIs, understand trends, identify opportunities and use predictive insights to support data-driven decision-making. Oglas AI builds dashboards around your organisation's workflows, objectives and management requirements rather than simply displaying charts.",
   },
 ];
 
@@ -313,27 +313,27 @@ const aiDashboardsProblems = [
   {
     title: "Fragmented Data",
     description:
-      "Information sits across systems, spreadsheets and departments, making it difficult to see the full picture.",
+      "Information is spread across systems, spreadsheets and departments, limiting visibility into overall business performance.",
   },
   {
     title: "Delayed Reporting",
     description:
-      "Manual consolidation pushes important numbers behind the decisions they are supposed to support.",
+      "Manual data consolidation delays management reporting and important business decisions.",
   },
   {
     title: "Conflicting Numbers",
     description:
-      "Different departments can calculate or report the same KPI differently, creating uncertainty about which number is correct.",
+      "Different departments may calculate the same KPI differently, making business performance difficult to measure consistently.",
   },
   {
     title: "Limited Visibility",
     description:
-      "Operational issues, performance changes and emerging risks can remain hidden until they become more difficult to address.",
+      "Operational inefficiencies, financial changes and emerging risks can remain unnoticed without connected analytics.",
   },
   {
     title: "Decision Gaps",
     description:
-      "Having access to data does not automatically provide the right insight, context or action at the moment a decision is required.",
+      "Access to business data alone is not enough. Teams need relevant insights, context and recommendations to determine what action should follow.",
   },
 ];
 
@@ -341,25 +341,25 @@ const aiDashboardsSources = [
   {
     title: "ERP & Business Systems",
     description:
-      "Connect operational data from platforms such as Odoo, SAP, Microsoft Dynamics, Zoho and other business systems.",
+      "Connect operational and financial information from platforms such as Odoo, SAP, Microsoft Dynamics 365, Zoho and other business systems through suitable ERP dashboard integration.",
     icon: Database,
   },
   {
     title: "CRM & Sales Data",
     description:
-      "Bring together customer behaviour, pipeline, sales and commercial performance data from platforms such as Salesforce, HubSpot, Zoho CRM and Shopify.",
+      "Combine customer behaviour analytics, sales performance, pipeline information and market trend analysis from platforms such as Salesforce, HubSpot, Zoho CRM and Shopify.",
     icon: TrendingUp,
   },
   {
     title: "Finance & HR",
     description:
-      "Connect financial, payroll and workforce information from systems such as QuickBooks, Tally, Xero and supported payroll platforms.",
+      "Bring together financial, payroll, receivables, collections and workforce information to support financial dashboards, KPI tracking and management reporting.",
     icon: FileSpreadsheet,
   },
   {
     title: "Production & Operations",
     description:
-      "Bring operational and production data together to monitor throughput, bottlenecks, utilisation, costs and other business-specific KPIs.",
+      "Connect production and operational data to monitor throughput, bottlenecks, utilisation, costs and business-specific KPIs through manufacturing analytics and operational performance monitoring.",
     icon: Factory,
   },
 ];
@@ -370,7 +370,7 @@ const aiDashboardsLadder = [
     title: "See",
     subtitle: "Live Visibility",
     description:
-      "Monitor the KPIs, metrics and business activity that matter to your organisation. Dashboards can refresh live or on a scheduled basis, depending on what each source system supports.",
+      "Monitor important KPIs, business metrics and operational activity through real-time dashboards or scheduled data refreshes, depending on the capabilities of each connected system.",
     icon: Eye,
   },
   {
@@ -378,7 +378,7 @@ const aiDashboardsLadder = [
     title: "Understand",
     subtitle: "AI-Assisted Insights",
     description:
-      "Identify patterns, unusual movements and trends across your business data. AI-assisted summaries can explain what changed and help users understand where attention may be required.",
+      "Use AI-assisted summaries, business performance analytics and data visualisation to understand trends, unusual movements and changes across your organisation.",
     icon: Brain,
   },
   {
@@ -386,7 +386,7 @@ const aiDashboardsLadder = [
     title: "Anticipate",
     subtitle: "Forecasting & Risk",
     description:
-      "Use historical and current data to support forecasts for areas such as demand, cash flow and capacity. Anomaly and risk detection can help identify unusual movements before they become larger business problems.",
+      "Apply predictive modelling and machine learning analytics to support sales forecasting, demand forecasting, cash flow projections and capacity planning. Anomaly detection can help identify unusual activity and emerging risks.",
     icon: Radar,
   },
   {
@@ -394,7 +394,7 @@ const aiDashboardsLadder = [
     title: "Act",
     subtitle: "Agent-Assisted Follow-Through",
     description:
-      "Route alerts, recommendations and follow-up actions to the person responsible. Where the underlying workflow supports automation, actions can be assisted or triggered through connected systems.",
+      "Route alerts, recommendations and follow-up actions to the responsible people. Where the required integrations and workflows support automation, actions can be assisted or triggered through connected systems.",
     icon: Rocket,
   },
 ];
@@ -403,92 +403,92 @@ const aiDashboardsCapabilities = [
   {
     title: "Executive Dashboards",
     description:
-      "Get a clear view of company-wide KPIs, financial performance and operational metrics that leadership is accountable for.",
+      "Get a unified view of company-wide KPIs, financial performance and operational metrics through executive dashboards designed around management requirements.",
     icon: Gauge,
   },
   {
     title: "Ask Your Data",
     description:
-      "Ask questions about your business data in plain language and receive answers, visualisations and supporting information without relying on an analyst for every question.",
+      "Ask questions about business data in plain language and receive answers, visualisations and supporting information without depending on an analyst for every query.",
     icon: MessageSquare,
   },
   {
     title: "Alerts That Reach You",
     description:
-      "Receive threshold and anomaly alerts through supported channels such as WhatsApp, email or Microsoft Teams, so important changes reach the people responsible.",
+      "Receive threshold-based and anomaly alerts through supported channels such as WhatsApp, email or Microsoft Teams, helping relevant teams respond to important changes.",
     icon: Bell,
   },
   {
     title: "One Definition Per KPI",
     description:
-      "Create a governed definition for every important KPI so that metrics such as gross margin, revenue and collections are calculated consistently across the business.",
+      "Establish consistent KPI definitions for metrics such as revenue, gross margin and collections, supporting reliable KPI tracking across departments.",
     icon: ListChecks,
   },
   {
     title: "Automated Reporting",
     description:
-      "Generate and distribute scheduled management packs and department-level reports without relying on repetitive manual reporting processes.",
+      "Generate and distribute scheduled management reports and department-level reports, reducing repetitive reporting work and supporting reporting automation across UAE operations.",
     icon: FileSpreadsheet,
   },
   {
     title: "Predictive Analytics & Forecasting",
     description:
-      "Use historical and current business data to support forecasting for areas such as demand, cash flow, capacity and other operational requirements.",
+      "Use historical and current data for KPI forecasting, sales forecasting, demand forecasting and operational planning. Predictive dashboards can help management assess possible trends and future requirements.",
     icon: LineChart,
   },
   {
     title: "Anomaly & Risk Detection",
     description:
-      "Identify unusual movements in areas such as cost, margin, inventory, receivables and collections.",
+      "Identify unusual movements in cost, margin, inventory, receivables and collections through data analysis and anomaly detection.",
     icon: Radar,
   },
   {
     title: "AI-Assisted Summaries",
     description:
-      "Turn complex dashboard movements into concise explanations that help users understand what changed and where attention may be required.",
+      "Convert complex dashboard movements into concise explanations and actionable business insights, helping teams understand what changed and where attention is needed.",
     icon: Sparkles,
   },
   {
     title: "Role-Based Access",
     description:
-      "Control what users can access based on their role, entity, branch or department.",
+      "Manage information access according to each user's role, business entity, branch or department.",
     icon: Lock,
   },
   {
     title: "Mobile & On-the-Go",
     description:
-      "Give authorised users access to the same business information through supported mobile experiences, helping leadership stay informed beyond the desktop.",
+      "Give authorised users access to business information through supported mobile experiences, helping management monitor performance beyond the desktop.",
     icon: Smartphone,
   },
 ];
 
 const aiDashboardsComparison = [
   {
-    traditional: "Shows what happened",
-    oglas: "Explains what changed and can help identify what is likely next",
+    traditional: "Shows historical business performance",
+    oglas: "Explains changes and helps identify possible future trends",
   },
   {
     traditional: "Requires users to monitor dashboards for issues",
-    oglas: "Alerts can bring important changes to the people responsible",
+    oglas: "Alerts can bring important changes to responsible teams",
   },
   {
-    traditional: "Departments may define KPIs differently",
-    oglas: "One agreed KPI definition can be governed across the business",
+    traditional: "Departments may calculate KPIs differently",
+    oglas: "Supports consistent, governed KPI definitions",
   },
   {
     traditional: "New questions may require analyst support",
     oglas: "Users can ask supported questions in plain language",
   },
   {
-    traditional: "Reporting follows the refresh cycle of the underlying system",
-    oglas: "Live or scheduled refresh can be matched to each source system",
+    traditional: "Reporting depends on system refresh cycles",
+    oglas: "Supports live or scheduled refresh based on source systems",
   },
   {
     traditional: "Ends with reporting and analysis",
-    oglas: "Can connect insight to alerts, recommendations and follow-up workflows",
+    oglas: "Can connect insights with recommendations and follow-up workflows",
   },
   {
-    traditional: "Often built around a reporting template",
+    traditional: "Often follows a standard reporting template",
     oglas: "Built around your systems, KPIs and business decisions",
   },
 ];
@@ -499,35 +499,35 @@ const aiDashboardsProcess = [
     title: "Decision Mapping",
     timeline: "Week 1",
     description:
-      "We document the decisions, questions and business outcomes the dashboards need to support before deciding what should be reported.",
+      "We identify the decisions, business questions and outcomes the dashboards need to support before determining what information should be reported.",
   },
   {
     number: "02",
     title: "Data & Systems Audit",
     timeline: "Week 1–2",
     description:
-      "We assess where the required data exists, whether it is reliable, what is missing and what can realistically be measured.",
+      "We assess available data sources, data quality, missing information and the systems that need to be connected.",
   },
   {
     number: "03",
     title: "KPI Definition",
     timeline: "Week 2",
     description:
-      "We establish agreed definitions for important metrics and align them with the relevant finance, operations and management stakeholders.",
+      "We establish consistent definitions for important metrics and align them with finance, operations and management stakeholders.",
   },
   {
     number: "04",
     title: "AI Dashboard Development",
     timeline: "Week 3–6",
     description:
-      "We build the dashboards, data models and required integrations against the relevant systems, reviewing progress at agreed milestones.",
+      "We build the dashboards, data models and required integrations around the approved KPIs and business requirements, reviewing progress at agreed milestones.",
   },
   {
     number: "05",
     title: "Rollout & Handover",
     timeline: "Week 6–8",
     description:
-      "We configure access, train the team and provide documentation so your organisation can own and use the dashboards after implementation.",
+      "We configure user access, train your team and provide documentation so your organisation can manage and use the dashboards after implementation.",
   },
 ];
 
@@ -539,9 +539,9 @@ const aiDashboardsGovernance = [
     icon: Building2,
   },
   {
-    title: "Role-based access",
+    title: "Role-Based Access",
     description:
-      "Users can be given access based on the entity, branch, department or information they are authorised to view.",
+      "Users can be given access according to their entity, branch, department and authorised information.",
     icon: Lock,
   },
   {
@@ -551,15 +551,15 @@ const aiDashboardsGovernance = [
     icon: ShieldCheck,
   },
   {
-    title: "Audit trails",
+    title: "Audit Trails",
     description:
-      "Where supported by the underlying implementation, access and relevant system activity can be logged for governance and accountability.",
+      "Where supported by the implementation, access and relevant system activity can be logged to support governance and accountability.",
     icon: ClipboardCheck,
   },
   {
-    title: "No data resale, no model training",
+    title: "No Data Resale, No Model Training",
     description:
-      "Oglas AI does not sell or resell customer business data, and customer business data is not used to train third-party models unless that specific arrangement has been explicitly agreed and disclosed.",
+      "Oglas AI does not sell or resell customer business data. Customer business data is not used to train third-party models unless that specific arrangement has been explicitly agreed and disclosed.",
     icon: ShieldCheck,
   },
 ];
@@ -568,45 +568,45 @@ const aiDashboardsBestFit = [
   {
     title: "Leadership & Management Teams",
     description:
-      "For leaders who need a connected view of the KPIs, financial performance and operational metrics they are accountable for.",
+      "For leaders who need executive dashboard development and a connected view of KPIs, financial performance and operational metrics.",
     icon: Target,
   },
   {
     title: "Growing & Mid-Sized Businesses",
     description:
-      "For organisations whose data becomes increasingly difficult to manage as teams, entities, systems and operations grow.",
+      "For organisations whose business data becomes harder to manage as teams, branches, entities, systems and operations expand.",
     icon: Rocket,
   },
   {
     title: "Data-Rich Operations",
     description:
-      "Particularly relevant to businesses in manufacturing, distribution, retail and e-commerce, F&B, logistics, construction and agri-processing.",
+      "For businesses requiring manufacturing analytics, production dashboards, retail analytics, sales dashboards, logistics analytics and operational reporting. We can also assess dashboard requirements for construction project monitoring, project costing and finance teams managing receivables ageing.",
     icon: Boxes,
   },
   {
     title: "Businesses Moving Beyond Reporting",
     description:
-      "For organisations that want to move beyond static reports toward forecasting, anomaly detection, alerts and AI-assisted analysis.",
+      "For organisations that want to move beyond static reports towards predictive analytics, anomaly detection, automated reporting and AI-assisted analysis.",
     icon: TrendingUp,
   },
 ];
 
 const aiDashboardsNotFor = [
   "Your data exists entirely within one system that already provides everything you need.",
-  "You are looking for a generic dashboard template rather than a solution built around your KPIs.",
-  "No internal stakeholder owns the numbers or decisions the dashboard is supposed to support.",
+  "You are looking for a generic dashboard template instead of a solution built around your KPIs.",
+  "No internal stakeholder owns the numbers or decisions the dashboard is supposed to support."
 ];
 
 const aiDashboardsExpectations = [
   {
     title: "Connected Business Visibility",
     description:
-      "Bring important information together across relevant systems and functions.",
+      "Bring relevant information together across systems, departments and business functions.",
   },
   {
     title: "Faster Access to Insight",
     description:
-      "Reduce the time spent searching through spreadsheets and manually prepared reports.",
+      "Reduce time spent searching through spreadsheets and preparing manual reports.",
   },
   {
     title: "Better Decision Support",
@@ -616,7 +616,7 @@ const aiDashboardsExpectations = [
   {
     title: "Built Around Your Business",
     description:
-      "Design dashboards around your actual systems, KPIs, workflows and decisions rather than forcing your organisation into a generic template.",
+      "Develop dashboards around your systems, KPIs, workflows and decisions rather than forcing your organisation into a generic template.",
   },
 ];
 
@@ -624,31 +624,20 @@ const aiDashboardsEngagements = [
   {
     title: "Data Readiness Audit",
     description:
-      "A fixed-scope assessment of your systems, data quality, KPI definitions and reporting requirements.",
-    includes: [
-      "Data and systems assessment",
-      "KPI and reporting review",
-      "Data readiness findings",
-      "Recommended next steps",
-      "Written assessment",
-    ],
+      "A focused assessment of your systems, data quality, KPI definitions and reporting requirements.",
+    includes: ["Data and systems assessment", "KPI and reporting review", "Data readiness findings", "Recommended next steps", "Written assessment"],
   },
   {
     title: "Single-Department Dashboard",
     description:
-      "A focused dashboard for a single business area, scoped around the systems, KPIs and data sources involved.",
+      "A focused dashboard for one business area, scoped around the relevant systems, KPIs and data sources.",
     includes: ["Finance", "Sales", "Production", "Operations"],
   },
   {
     title: "Executive Intelligence Layer",
     description:
-      "A multi-system, potentially multi-entity intelligence layer combining executive dashboards with capabilities such as forecasting, alerts, governed KPIs and supported agent-assisted workflows.",
-    includes: [
-      "Multi-system integration",
-      "Governed KPIs",
-      "Forecasting & alerts",
-      "Agent-assisted workflows",
-    ],
+      "A multi-system, potentially multi-entity intelligence layer combining executive dashboards with capabilities such as predictive analytics, alerts, governed KPIs and supported agent-assisted workflows.",
+    includes: ["Multi-system integration", "Governed KPIs", "Forecasting and alerts", "Agent-assisted workflows"],
   },
 ];
 
@@ -665,10 +654,11 @@ const aiDashboardsIntegrations = [
   "Shopify",
   "Google Sheets",
   "Microsoft Excel",
+  "Power BI",
   "SQL Server",
   "PostgreSQL",
   "MySQL",
-  "REST APIs",
+  "REST APIs"
 ];
 
 const customSoftwareProblems = [
@@ -1178,7 +1168,7 @@ function AiDashboardsBreadcrumbStructuredData() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "AI Dashboards & Decision Intelligence",
+        name: "AI Analytics, Business Intelligence & Dashboard Solutions",
         item: `${baseUrl}/ai-powered-dashboards-in-dubai-uae`,
       },
     ],
@@ -1199,10 +1189,10 @@ function AiDashboardsServiceStructuredData() {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${baseUrl}/ai-powered-dashboards-in-dubai-uae#service`,
-    name: "AI Dashboards & Decision Intelligence",
-    serviceType: "Business Intelligence & Decision Intelligence",
+    name: "AI Analytics, Business Intelligence & Dashboard Solutions",
+    serviceType: "AI Analytics, Business Intelligence & Dashboard Solutions",
     description:
-      "Oglas AI builds AI dashboards that connect ERP, CRM, finance, HR and operations data into a governed intelligence layer with forecasting, alerts and AI-assisted analysis.",
+      "Oglas AI delivers AI analytics services in Dubai and across the UAE, connecting ERP, CRM, finance, HR, sales and production data into a unified business intelligence view. Our AI-powered dashboards help businesses monitor KPIs, identify performance changes, uncover predictive insights and make faster, data-driven decisions.",
     provider: {
       "@type": "Organization",
       "@id": `${baseUrl}/#organization`,
@@ -1959,14 +1949,10 @@ function AiDashboardsPage() {
               AI-Powered Business Intelligence
             </p>
             <h1 className="mt-7 text-[2.6rem] text-white sm:text-5xl md:text-6xl lg:text-[4.1rem]">
-              <SplitTitle>{"AI Dashboards & Decision Intelligence"}</SplitTitle>
+              <SplitTitle>{"AI Analytics, Business Intelligence & Dashboard Solutions"}</SplitTitle>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-              Oglas AI provides AI dashboard services in Dubai and across the
-              UAE, connecting <a className="content-link" href="/erp-software-company-in-dubai-uae">ERP</a>, CRM, finance, HR and production data into one
-              live business intelligence view. Our AI-powered dashboards surface
-              what changed, help identify what needs attention, forecast what
-              may happen next, and support faster business decisions.
+              Oglas AI delivers AI analytics services in Dubai and across the UAE, connecting <Link className="content-link" href="/erp-software-company-in-dubai-uae">ERP</Link>, CRM, finance, HR, sales and production data into a unified business intelligence view. Our AI-powered dashboards help businesses monitor KPIs, identify performance changes, uncover predictive insights and make faster, data-driven decisions.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -2042,22 +2028,13 @@ function AiDashboardsPage() {
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>
-              Your business already generates valuable data across finance,
-              sales, operations, HR and production. But when that information
-              sits in separate spreadsheets, platforms and disconnected reports,
-              a clear picture of performance can arrive days after the decision
-              needed to be made.
+              Your business generates valuable data across finance, sales, operations, HR and production. But when information remains scattered across spreadsheets, software platforms and disconnected reports, understanding business performance becomes difficult and time-consuming.
             </p>
             <p>
-              Leadership should not have to wait for someone to consolidate
-              spreadsheets, reconcile conflicting numbers or prepare another
-              management report before understanding what is happening.
+              Leadership should not have to wait for manually consolidated reports or reconcile conflicting numbers to understand what is happening across the organisation.
             </p>
             <p>
-              Oglas AI turns fragmented business data into a connected
-              intelligence layer — bringing your teams from static reports to a
-              clearer view of what is happening, what needs attention, and what
-              action should follow.
+              Oglas AI connects fragmented business data into a central intelligence layer, helping teams move beyond static dashboard reporting towards actionable business insights, clearer performance monitoring and better decisions.
             </p>
           </div>
 
@@ -2084,19 +2061,14 @@ function AiDashboardsPage() {
             What Oglas AI Builds
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Business Intelligence Built on Your Live Systems"}</SplitTitle>
+            <SplitTitle>{"AI Analytics & Business Intelligence Built on Your Live Systems"}</SplitTitle>
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>
-              Oglas AI connects data from your ERP, CRM, finance, HR, sales,
-              production and operational systems to deliver business
-              intelligence solutions through a governed business intelligence
-              layer.
+              Oglas AI develops custom AI analytics solutions that connect ERP, CRM, finance, HR and operational data into a structured business intelligence environment. Our solutions combine business data analytics, data visualisation and AI-assisted analysis to provide actionable insights around your organisation&#x27;s priorities.
             </p>
             <p>
-              These AI dashboard solutions are built around the systems you
-              already use, the KPIs your teams are responsible for and the
-              decisions leadership needs to make.
+              Each AI dashboard is designed around your existing systems, business requirements, KPI definitions and management decisions.
             </p>
           </div>
 
@@ -2116,7 +2088,7 @@ function AiDashboardsPage() {
                     {item.title === "Production & Operations" ? (
                       <InlineContentLink
                         text={item.description}
-                        phrase="operational and production data"
+                        phrase="production and operational data"
                         href="/insights/manufacturing-data-integration-uae"
                       />
                     ) : item.title === "CRM & Sales Data" ? (
@@ -2133,13 +2105,11 @@ function AiDashboardsPage() {
           </div>
 
           <div className="mt-12 rounded-2xl glass-light p-6">
-            <p className="text-sm font-semibold text-onyx">
+            <h3 className="text-sm font-semibold text-onyx">
               Integrations Oglas AI can work with
-            </p>
+            </h3>
             <p className="mt-3 text-sm leading-7 text-steel">
-              Supported business applications, spreadsheets, databases and APIs,
-              depending on the systems, data structure and requirements of the
-              project.
+              Supported business applications, spreadsheets, databases and APIs, depending on the systems, data structure and project requirements.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               {aiDashboardsIntegrations.map((tool) => (
@@ -2152,8 +2122,7 @@ function AiDashboardsPage() {
               ))}
             </div>
             <p className="mt-4 text-xs text-steel">
-              Working with something else? Most business systems can be
-              connected through their API or database.
+              Working with another system? We can assess the available API or database access and identify a suitable integration approach.
             </p>
           </div>
         </div>
@@ -2170,16 +2139,10 @@ function AiDashboardsPage() {
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>
-              A dashboard shows you what happened. Decision intelligence helps
-              you understand what is happening, what needs attention, what may
-              happen next and what action should follow.
+              A traditional dashboard shows what happened. AI-driven business intelligence helps explain what changed, identify what needs attention and assess what may happen next.
             </p>
             <p>
-              Oglas AI combines business intelligence with decision
-              intelligence solutions, AI-assisted analysis, forecasting, alerts
-              and workflow support. Your AI-powered dashboards can surface
-              patterns, highlight unusual changes, provide context around
-              performance and route important actions to the people responsible.
+              Oglas AI combines business intelligence with decision intelligence solutions, AI-assisted analysis, predictive analytics, alerts and workflow support. Our AI dashboards can identify patterns, highlight anomalies, provide context around business performance and help route relevant actions to the responsible teams.
             </p>
           </div>
 
@@ -2220,13 +2183,10 @@ function AiDashboardsPage() {
             Capabilities
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"Built for the Way Your Business Operates"}</SplitTitle>
+            <SplitTitle>{"AI Dashboard Capabilities for the Way Your Business Operates"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            From executive reporting to operational analysis, Oglas AI
-            dashboards bring together the capabilities businesses need to
-            monitor performance, understand trends, identify emerging issues
-            and act on what matters.
+            From executive reporting to operational analytics, Oglas AI dashboards combine KPI monitoring, predictive insights and intelligent reporting to help organisations understand performance and act on relevant information.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
@@ -2261,8 +2221,7 @@ function AiDashboardsPage() {
             <SplitTitle>{"Traditional Dashboards vs Decision Intelligence"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-3xl text-base leading-8 text-steel md:text-lg">
-            Most businesses already have a reporting tool. The difference is not
-            the chart — it is what happens after you look at it.
+            Most businesses already use reporting tools. The difference is not simply the dashboard design; it is how effectively the information supports business decisions.
           </p>
 
           <div className="mt-10 overflow-x-auto rounded-xl border border-black/10">
@@ -2307,11 +2266,7 @@ function AiDashboardsPage() {
             <SplitTitle>{"Decision Intelligence Built Around Real Operations"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            AI dashboards earn their place when they change what a business does
-            — not simply what it sees. Oglas AI provides business intelligence
-            services and decision-support solutions around real operational
-            environments where data, workflows and management decisions are
-            connected.
+            AI dashboards are valuable when they improve how businesses understand and manage operations, not simply how they display information. Oglas AI provides business intelligence services and analytics solutions around operational environments where financial data, workflows and management decisions need to work together.
           </p>
 
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
@@ -2323,11 +2278,7 @@ function AiDashboardsPage() {
                 ERP and BI Dashboards for Steel Manufacturing Visibility
               </h3>
               <p className="mt-4 text-sm leading-7 text-steel">
-                A UAE steel manufacturing business needed better visibility into
-                workshop activity, project costing, client payment cycles, cash
-                flow movement and ageing reports. Oglas AI implemented an ERP
-                and BI approach that connected operational and financial
-                information into a clearer management view.
+                A UAE steel manufacturing business needed better visibility into workshop activity, project costing, client payment cycles, cash flow and receivables ageing. Oglas AI implemented an ERP and business intelligence approach that connected operational and financial information into a clearer management view.
               </p>
               <p className="mt-4 text-sm font-semibold text-onyx">
                 The solution brought together:
@@ -2348,18 +2299,13 @@ function AiDashboardsPage() {
                 ))}
               </ul>
               <p className="mt-5 text-sm leading-7 text-steel">
-                A machine learning layer also provided a foundation for
-                analysing project-costing patterns and supporting future
-                automation opportunities.
+                A machine learning layer also established a foundation for analysing project-costing patterns and supporting future automation opportunities.
               </p>
               <p className="mt-4 text-sm font-semibold text-onyx">
                 Business impact
               </p>
               <p className="mt-2 text-sm leading-7 text-steel">
-                The solution gave management a more complete view of operations,
-                project performance, receivables and cash flow. It helped
-                identify areas of cashflow leakage and improved visibility into
-                project costing and collections.
+                Management gained a more complete view of operations, project performance, receivables and cash flow. The solution helped identify areas of cash flow leakage and improve visibility into project costing and collections.
               </p>
               <p className="mt-4 text-sm leading-7 text-steel">
                 Learn how to distinguish impressive AI features from <Link className="content-link" href="/insights/the-difference-between-ai-that-looks-smart-and-ai-that-saves-money">AI that delivers measurable business value</Link>.
@@ -2374,15 +2320,10 @@ function AiDashboardsPage() {
                 Business Intelligence for Farming & Packhouse Operations
               </h3>
               <p className="mt-4 text-sm leading-7 text-steel">
-                Oglas AI also applies ERP, business intelligence and operational
-                reporting to agriculture and packhouse environments, where
-                production activity, inventory, procurement, sales and
-                operational information need to work together.
+                Oglas AI also applies ERP, business intelligence and operational reporting to agriculture and packhouse environments, where production activity, inventory, procurement and sales information need to work together.
               </p>
               <p className="mt-4 text-sm leading-7 text-steel">
-                The solution can provide management with a clearer view across
-                operational processes while creating a stronger foundation for
-                reporting, analysis and future automation.
+                The solution provides management with clearer operational visibility and a stronger foundation for production analytics, reporting and future automation.
               </p>
               <Link
                 href="/case-studies"
@@ -2407,15 +2348,10 @@ function AiDashboardsPage() {
           </h2>
           <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
             <p>
-              Dashboard projects can fail when they begin with the data that
-              happens to exist rather than the decisions the business actually
-              needs to make.
+              Dashboard projects can fail when they focus on available data instead of the decisions the business needs to make. Our AI dashboard development process starts by understanding business objectives, the KPIs that support them and the data required to measure performance reliably.
             </p>
             <p>
-              Our AI dashboard development process starts with understanding
-              the decisions your business needs to make, which KPIs support
-              those decisions and what data is required to measure them
-              reliably.
+              For organisations looking for dashboard development in Dubai or AI dashboard development across the UAE, each project follows a structured implementation process.
             </p>
           </div>
 
@@ -2455,17 +2391,10 @@ function AiDashboardsPage() {
           <div className="mt-6 grid gap-10 lg:grid-cols-[1.05fr_0.95fr]">
             <div className="max-w-3xl space-y-5 text-base leading-8 text-steel md:text-lg">
               <p>
-                Incomplete records, duplicate customer entries, inconsistent KPI
-                definitions and differences between operational records and
-                system data are common starting points. They are not
-                necessarily reasons to stop a dashboard project.
+                Incomplete records, duplicate customer entries, inconsistent KPI definitions and differences between operational and financial data are common challenges. They do not automatically prevent a successful dashboard project.
               </p>
               <p>
-                Oglas AI can begin with a data readiness assessment to determine
-                what is usable today, what needs work and which data can reliably
-                support your dashboard requirements. You receive a written
-                assessment whether or not you decide to proceed with the full
-                build.
+                Oglas AI can begin with a data readiness assessment to determine what information is usable, what needs improvement and which data sources can reliably support your AI analytics and business intelligence requirements. You receive a written assessment whether or not you proceed with the full implementation.
               </p>
               <TalkToOglas
                 className="btn btn-primary"
@@ -2486,7 +2415,7 @@ function AiDashboardsPage() {
                   "Which systems should be connected",
                   "Which KPIs can be measured reliably",
                   "What gaps need to be addressed",
-                  "What can realistically be delivered from the available data",
+                  "What can realistically be delivered using the available data",
                 ].map((item) => (
                   <li key={item} className="flex gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald" />
@@ -2509,10 +2438,7 @@ function AiDashboardsPage() {
             <SplitTitle>{"Your Data Stays Yours"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            Connecting finance, HR, operational and customer data to a new
-            intelligence layer requires clear controls around access, hosting
-            and governance. Oglas AI approaches these requirements around the
-            needs of your business and deployment environment.
+            Connecting finance, HR, operational and customer information to an intelligence layer requires clear controls around data access, hosting and governance. Oglas AI plans these controls around your business requirements and deployment environment.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-5">
@@ -2544,12 +2470,10 @@ function AiDashboardsPage() {
             Who It&apos;s For
           </p>
           <h2 className="mt-6 max-w-3xl text-4xl leading-[1.05] text-onyx md:text-[3.2rem]">
-            <SplitTitle>{"AI Dashboards Built Around Your Business"}</SplitTitle>
+            <SplitTitle>{"AI Analytics & Dashboards Built Around Your Business"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            Oglas AI provides AI Dashboard Services in Dubai and across the
-            UAE for businesses that need clearer visibility, faster analysis
-            and stronger decision support across their operations.
+            Oglas AI provides AI analytics and dashboard development services in Dubai and across the UAE for organisations that need connected business information, faster analysis and better decision support.
           </p>
 
           <p className="mt-10 text-sm font-semibold uppercase tracking-[0.16em] text-onyx">
@@ -2592,14 +2516,13 @@ function AiDashboardsPage() {
                 ))}
               </ul>
               <p className="mt-5 text-sm italic leading-7 text-steel">
-                A successful dashboard needs a decision-maker and a business
-                purpose, not just a collection of charts.
+                A successful dashboard needs a clear business purpose and a decision-maker, not just a collection of charts.
               </p>
             </div>
 
             <div className="rounded-2xl glass-light p-7">
               <h3 className="text-lg font-semibold text-onyx">
-                What you can expect
+                What You Can Expect
               </h3>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
                 {aiDashboardsExpectations.map((item) => (
@@ -2628,10 +2551,7 @@ function AiDashboardsPage() {
             <SplitTitle>{"How Projects Are Scoped"}</SplitTitle>
           </h2>
           <p className="mt-5 max-w-4xl text-base leading-8 text-steel md:text-lg">
-            Every Oglas AI dashboard project is scoped around the systems, KPIs,
-            integrations and decisions involved rather than sold as a fixed
-            one-size-fits-all package. Most engagements fall into one of three
-            shapes.
+            Every Oglas AI dashboard development project is scoped around the systems, KPIs, integrations and decisions involved, rather than sold as a fixed, one-size-fits-all package. Most engagements fall into one of three categories.
           </p>
 
           <div className="mt-12 grid gap-5 md:grid-cols-3">
@@ -2681,7 +2601,7 @@ function AiDashboardsPage() {
             {aiDashboardsFaqs.map((faq) => (
               <details key={faq.question} className="group p-6">
                 <summary className="cursor-pointer list-none pr-8 text-lg font-semibold text-onyx marker:hidden">
-                  {faq.question}
+                  <h3>{faq.question}</h3>
                 </summary>
                 <p className="mt-4 max-w-3xl text-sm leading-7 text-steel">
                   {faq.answer}
@@ -2703,9 +2623,7 @@ function AiDashboardsPage() {
               <SplitTitle>{"Turn Your Business Data Into Better Decisions"}</SplitTitle>
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-white/70">
-              Your business already has the data. The challenge is turning it
-              into a reliable view of what is happening, what needs attention
-              and what should happen next.
+              Your business already has the data. The challenge is turning it into reliable AI analytics, actionable business insights and a clear view of what is happening, what needs attention and what should happen next.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
