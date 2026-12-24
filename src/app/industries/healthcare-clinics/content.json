@@ -714,6 +714,10 @@
             {
               "type": "paragraph",
               "text": "Where existing systems support suitable integration methods, Oglas AI can assess opportunities to connect them with relevant administrative workflows and reporting applications."
+            },
+            {
+              "type": "paragraph",
+              "text": "Integration feasibility depends on available APIs, data access permissions, vendor support, security requirements and compatibility with the existing software."
             }
           ]
         },
@@ -757,12 +761,7 @@
           ]
         }
       ],
-      "closing": [
-        {
-          "type": "paragraph",
-          "text": "Integration feasibility depends on available APIs, data access permissions, vendor support, security requirements and compatibility with the existing software."
-        }
-      ]
+      "closing": []
     },
     {
       "title": "Related Software Services & Insights",
