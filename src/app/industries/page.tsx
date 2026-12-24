@@ -226,6 +226,12 @@ export default function IndustriesPage() {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 ) : null}
+                {industry.slug === "healthcare-clinics" ? (
+                  <Link href="/industries/healthcare-clinics" className="content-link mt-6 inline-flex items-center gap-2 font-semibold">
+                    Explore healthcare clinic software
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>
