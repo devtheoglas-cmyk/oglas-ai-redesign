@@ -30,6 +30,7 @@ const industryHref = (slug: string) => {
   if (slug === "security-surveillance") return "/industries/security-surveillance";
   if (slug === "trading-distribution") return "/industries/trading-distribution";
   if (slug === "healthcare-clinics") return "/industries/healthcare-clinics";
+  if (slug === "marketing-agencies") return "/industries/marketing-agencies";
   return `/industries#${slug}`;
 };
 

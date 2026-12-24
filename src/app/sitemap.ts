@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/industries/security-surveillance",
     "/industries/trading-distribution",
     "/industries/healthcare-clinics",
+    "/industries/marketing-agencies",
     "/case-studies",
     "/insights",
     "/about",
